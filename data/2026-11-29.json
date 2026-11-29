@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-11-29T22:05:30+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "한동훈, ‘조작 제명’ 반발 속 국민의힘 제명 결의 무효 소송 예고",
+      "summary": "장동혁 대표의 재징계 시사와 격화하는 계파 갈등",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/526416"
+    },
+    {
+      "rank": 2,
+      "title": "단둥 철로 가림막에 호텔 예약 중단…김정은, 12월 초 방중 정상회담 추진",
+      "summary": "마이애미 G20 정상회의 앞둔 6개월 만의 북·중 정상회담과 대미 전략 조율 관측",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/526417"
+    },
+    {
+      "rank": 3,
+      "title": "'조희대 탄핵 추진' 파장 속 모이는 법관들…공동 성명 채택 여부 주목",
+      "summary": "정치권의 사법권 침해 공방과 법원 내부 자성론 속 찬반 쟁점",
+      "article_count": 87,
+      "url": "https://newsboy.news/news/526418"
+    },
+    {
+      "rank": 4,
+      "title": "서울 대치동 아파트 1층서 화재…일가족 4명 중 70대 부부 참변",
+      "summary": "경비원·주민들의 다급했던 창문 구조와 30여 분 만의 완진",
+      "article_count": 68,
+      "url": "https://newsboy.news/news/526419"
+    },
+    {
+      "rank": 5,
+      "title": "증시 변동성 대응에 20조원대 증안펀드 확대·재가동 본격화",
+      "summary": "금융권 자본 부담 완화 건의와 실질적 방어 효과 논란",
+      "article_count": 64,
+      "url": "https://newsboy.news/news/526420"
+    },
+    {
+      "rank": 6,
+      "title": "주말 추위 물러나고 낮 최고 20도 포근…강풍에 산불 위험",
+      "summary": "큰 일교차와 동해안 건조특보 속 화재 및 강풍 대비",
+      "article_count": 58,
+      "url": "https://newsboy.news/news/526421"
+    },
+    {
+      "rank": 7,
+      "title": "강풍 속 번진 경주 양남면 야산 산불 7시간여 만에 주불 진화",
+      "summary": "신속한 주민 대피로 인명 피해 방지 및 잔불 정리·원인 조사 착수",
+      "article_count": 55,
+      "url": "https://newsboy.news/news/526422"
+    },
+    {
+      "rank": 8,
+      "title": "인천 대초지도 해상서 부선·어선 충돌 뒤 침몰…선장 1명 실종",
+      "summary": "가용 장비 총동원 수색과 정부의 인명 구조 최우선 지시",
+      "article_count": 48,
+      "url": "https://newsboy.news/news/526423"
+    },
+    {
+      "rank": 9,
+      "title": "시총 미달해도 일정 이익 내면 상장폐지 면한다…퇴출 요건 대폭 완화",
+      "summary": "회복 요건 완화와 상폐유예 종목 거래 재개 조치",
+      "article_count": 42,
+      "url": "https://newsboy.news/news/526424"
+    },
+    {
+      "rank": 10,
+      "title": "민주당 '65세 정년' 중재안 마련…노사 반발 속 연내 입법 추진",
+      "summary": "청년 채용 위축 우려와 소득 공백 해소 요구 충돌",
+      "article_count": 38,
+      "url": "https://newsboy.news/news/526425"
+    }
+  ]
+}
