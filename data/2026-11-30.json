@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-11-30T22:05:22+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "김정은, 시진핑 초청으로 첫 국빈 방중… 6개월 만에 북중 정상회담",
+      "summary": "대미 외교 전략 조율과 국경 경제협력 확대 모색",
+      "article_count": 220,
+      "url": "https://newsboy.news/news/527452"
+    },
+    {
+      "rank": 2,
+      "title": "범진보 5당의 조희대 탄핵 공조 맞서 법관대표회의 '공동대응' 의결",
+      "summary": "전원합의체 중단 우려와 예산 정국 속 표결 시점 쟁점",
+      "article_count": 208,
+      "url": "https://newsboy.news/news/527453"
+    },
+    {
+      "rank": 3,
+      "title": "세종시 중학교서 전직 공무원 흉기 난동…교직원 2명 중상",
+      "summary": "보복 범죄 의혹 집중 수사와 전교생 조기 귀가·임시 휴교",
+      "article_count": 204,
+      "url": "https://newsboy.news/news/527454"
+    },
+    {
+      "rank": 4,
+      "title": "최민희 최고위원 '자격정지 2년' 중징계… 친청계 김민석 면전서 집단 반발",
+      "summary": "재심·법적 대응 예고와 장외 퇴진 집회로 번진 계파 내홍",
+      "article_count": 190,
+      "url": "https://newsboy.news/news/527455"
+    },
+    {
+      "rank": 5,
+      "title": "거래소·금투협 이어 에프앤가이드까지…자본시장 핵심 유관기관 잇단 해킹 피해",
+      "summary": "금융당국의 긴급 현장점검 착수와 업계 전반 추가 유출 차단 조치",
+      "article_count": 131,
+      "url": "https://newsboy.news/news/527456"
+    },
+    {
+      "rank": 6,
+      "title": "이재명 대통령, '조작기소 특검'에 민주당 추천 이임성 변호사 임명",
+      "summary": "과거 경기도 고문 이력에 따른 이해충돌 논란과 형사사건 공소취소 쟁점",
+      "article_count": 117,
+      "url": "https://newsboy.news/news/527457"
+    },
+    {
+      "rank": 7,
+      "title": "증안펀드 가동과 외인 매수에 코스피 6% 급등…매수 사이드카 발동",
+      "summary": "10조원대 자금 납입 착수와 반도체 대형주 중심의 외국인 매수세 집중",
+      "article_count": 110,
+      "url": "https://newsboy.news/news/527458"
+    },
+    {
+      "rank": 8,
+      "title": "증시 변동성 대응 나선 금융권, 증안펀드 10조7600억원 납입 착수",
+      "summary": "펀드 규모 20조원대 확대 추진과 금융사 자본 규제 완화 검토",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/527459"
+    },
+    {
+      "rank": 9,
+      "title": "스페인 조기 총선 우파 연합 과반 확보…8년 만의 정권 교체 확실시",
+      "summary": "프랑코 독재 종식 51년 만의 극우 중앙정부 입성 전망",
+      "article_count": 80,
+      "url": "https://newsboy.news/news/527460"
+    },
+    {
+      "rank": 10,
+      "title": "트럼프의 '베이브 루스' 엄호 속 복귀한 젠슨 황, 美 의회 검증대 오른다",
+      "summary": "대중 반도체 유출 의혹과 복귀 개입을 둘러싼 초당적 안보 공세",
+      "article_count": 74,
+      "url": "https://newsboy.news/news/527461"
+    }
+  ]
+}
