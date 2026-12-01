@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-01",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-01T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "김정은, 44년 만에 첫 국빈 방중…시진핑과 정상회담 돌입",
+      "summary": "미·중 정상회담 앞둔 대미 전략 조율과 핵심 외교 라인 총출동",
+      "article_count": 336,
+      "url": "https://newsboy.news/news/528661"
+    },
+    {
+      "rank": 2,
+      "title": "강풍 타고 민가 위협한 강릉 산불, 7시간 만에 주불 진화",
+      "summary": "국가소방동원령 속 민가 방어선 사수와 인명피해 없는 진화",
+      "article_count": 248,
+      "url": "https://newsboy.news/news/528662"
+    },
+    {
+      "rank": 3,
+      "title": "사랑의온도탑 첫날부터 32.3도…역대 최대 4650억 원 나눔 대장정 개막",
+      "summary": "취약계층 기초생계 지원과 재난 위기 대응을 위한 전국 모금 돌입",
+      "article_count": 124,
+      "url": "https://newsboy.news/news/528663"
+    },
+    {
+      "rank": 4,
+      "title": "세종 중학교 교직원 피습 사망…전국 학교 출입·안전관리 전면 재검토",
+      "summary": "방문 사전예약제 도입과 가석방 없는 무기형 신속 추진",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/528664"
+    },
+    {
+      "rank": 5,
+      "title": "국민의힘 '조작징계' 논란 속 한동훈 법적 대응 착수…계파 전면전 비화",
+      "summary": "가처분 인용 시 재징계 시사와 원외 당협위원장 81명의 맞불 성명",
+      "article_count": 97,
+      "url": "https://newsboy.news/news/528665"
+    },
+    {
+      "rank": 6,
+      "title": "\"증시 조정 끝났다\"…월가, 연말 강세장 전망 속 저가 매수 권고",
+      "summary": "연준 긴축 완화 기대 속 AI·반도체 우량주 중심 저가 매수세",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/528666"
+    },
+    {
+      "rank": 7,
+      "title": "美 기술주 훈풍과 증안펀드 가동 기대…코스피 장중 5300선 돌파",
+      "summary": "외국인 대규모 매수 속 차익 실현 부담과 엔비디아 의회 증언 변수",
+      "article_count": 89,
+      "url": "https://newsboy.news/news/528667"
+    },
+    {
+      "rank": 8,
+      "title": "5대 은행 첫 1970년대생 수장 나온다…차기 국민은행장에 1972년생 서기원 발탁",
+      "summary": "AI 에이전트 뱅킹 대비와 연말 금융권 세대교체 확산 전망",
+      "article_count": 78,
+      "url": "https://newsboy.news/news/528668"
+    },
+    {
+      "rank": 9,
+      "title": "내년도 예산안 법정 시한 D-1, 162조 미래대응기금 놓고 여야 막판 충돌",
+      "summary": "지방교부세 복원과 기금운용 통제권을 둘러싼 여야 대치 및 본회의 자동부의",
+      "article_count": 78,
+      "url": "https://newsboy.news/news/528669"
+    },
+    {
+      "rank": 10,
+      "title": "낮엔 20도 안팎 포근하나 아침엔 뚝…최대 20도 일교차 속 '기온 널뛰기'",
+      "summary": "동해안 12일째 건조특보와 산불 비상 속 전국 겨울비 예보",
+      "article_count": 55,
+      "url": "https://newsboy.news/news/528670"
+    }
+  ]
+}
