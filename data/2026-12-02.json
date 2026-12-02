@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-02",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-02T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "44년 만의 국빈 방중 김정은, 시진핑 만나 “북중관계가 대외정책 제1과업”",
+      "summary": "중난하이 최고 예우와 공식 발표문서 사라진 ‘비핵화’",
+      "article_count": 277,
+      "url": "https://newsboy.news/news/529822"
+    },
+    {
+      "rank": 2,
+      "title": "'투자의 귀재' 워런 버핏 버크셔 해서웨이 명예회장 96세로 별세",
+      "summary": "60년 가치투자의 전설과 재산 99% 사회 환원 유산",
+      "article_count": 206,
+      "url": "https://newsboy.news/news/529823"
+    },
+    {
+      "rank": 3,
+      "title": "민주당 '조희대 탄핵안' 지도부 보고에 법원 안팎 반발 확산",
+      "summary": "판사회의 소집 요구와 변협 원로들의 탄핵 중단 성명",
+      "article_count": 189,
+      "url": "https://newsboy.news/news/529824"
+    },
+    {
+      "rank": 4,
+      "title": "젠슨 황 12시간 청문회서 ‘모른다’ 일관…칩 우회 반출 첫 인정",
+      "summary": "의회의 심각한 안보 불감증 질타와 트럼프 대통령의 엄호",
+      "article_count": 131,
+      "url": "https://newsboy.news/news/529825"
+    },
+    {
+      "rank": 5,
+      "title": "전통 종이 한지 유네스코 인류무형유산 등재…한국 24번째 유산",
+      "summary": "공동체 전승 가치 공인과 세계화·산업화 추진",
+      "article_count": 126,
+      "url": "https://newsboy.news/news/529826"
+    },
+    {
+      "rank": 6,
+      "title": "美 반도체 훈풍에 코스피 5300선 안착…삼성전자·SK하이닉스 동반 랠리",
+      "summary": "엔비디아 규제 완화 기대감과 외국인 9500억원대 순매수 유입",
+      "article_count": 119,
+      "url": "https://newsboy.news/news/529827"
+    },
+    {
+      "rank": 7,
+      "title": "노사 합의 불발 속 2037년 '65세 정년' 입법 시동…민주당 중재안 3일 발의",
+      "summary": "퇴직 후 재고용 병행과 취업규칙 개편 특례를 둘러싼 노사 쟁점",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/529828"
+    },
+    {
+      "rank": 8,
+      "title": "\"권력 잃으면 광인 행태\" 유시민 직격에 '절대반지'로 맞선 이재명 대통령",
+      "summary": "'동물농장' 비판과 야당의 '자기고백' 직격으로 번진 권력론 공방",
+      "article_count": 100,
+      "url": "https://newsboy.news/news/529829"
+    },
+    {
+      "rank": 9,
+      "title": "당정, 103조 6천억 규모 5차 철도망 합의…비수도권 60% 배분",
+      "summary": "수도권 GTX 신규 노선 확충과 주요 병목 해소 및 연내 확정 고시 추진",
+      "article_count": 98,
+      "url": "https://newsboy.news/news/529830"
+    },
+    {
+      "rank": 10,
+      "title": "여야, 4.1조 원 증액한 825조 원 규모 내년도 예산안 전격 합의",
+      "summary": "미래대응기금 지출변경 한도 축소와 지방재정 추가 지원 타결",
+      "article_count": 94,
+      "url": "https://newsboy.news/news/529831"
+    }
+  ]
+}
