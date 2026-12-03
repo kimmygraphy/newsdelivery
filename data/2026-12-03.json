@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-03T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "'계엄 2주년'에 사과 대신 與 역공 펼친 與 지도부와 갈라진 당내 여론",
+      "summary": "대법원 내란 판결 수용 및 추가 사과 요구를 둘러싼 내홍 확산",
+      "article_count": 246,
+      "url": "https://newsboy.news/news/531040"
+    },
+    {
+      "rank": 2,
+      "title": "SK그룹, 4년 만에 세 자릿수 임원 발탁…AI·미래 사업 중심 대규모 세대교체",
+      "summary": "80년대생 전진 배치와 수펙스협의회 개편을 통한 성장 동력 강화",
+      "article_count": 245,
+      "url": "https://newsboy.news/news/531041"
+    },
+    {
+      "rank": 3,
+      "title": "전국 주요 지자체 내년 국비 일제히 ‘역대 최대’…신산업·교통망 동력 확보",
+      "summary": "첨단 미래산업 육성과 핵심 교통망 확충을 위한 전략적 재원 마련",
+      "article_count": 227,
+      "url": "https://newsboy.news/news/531042"
+    },
+    {
+      "rank": 4,
+      "title": "김정은, 사흘간 첫 중국 국빈방문 마치고 귀국길…'특급 예우' 속 연대 과시",
+      "summary": "중난하이 차담과 당기 첫 배치부터 톈진 산업 현장 시찰까지",
+      "article_count": 145,
+      "url": "https://newsboy.news/news/531043"
+    },
+    {
+      "rank": 5,
+      "title": "미 의회 선 젠슨 황, 엔비디아 AI 칩 ‘중국 우회 반출’ 첫 시인",
+      "summary": "내부 통제 부실 논란과 백악관 개입 의혹 속 상무장관 청문회 확산",
+      "article_count": 142,
+      "url": "https://newsboy.news/news/531044"
+    },
+    {
+      "rank": 6,
+      "title": "현대차, 30년 만의 국내 신공장 울산 준공…전기차 대전환 본격화",
+      "summary": "글로벌 마더 팩토리 도약과 전기차 구매 부담 완화 모색",
+      "article_count": 137,
+      "url": "https://newsboy.news/news/531045"
+    },
+    {
+      "rank": 7,
+      "title": "대법원, 김건희 여사 '매관매직 의혹' 징역 5년 확정",
+      "summary": "주요 청탁 금품 몰수와 누적 형량 9년 확정",
+      "article_count": 126,
+      "url": "https://newsboy.news/news/531046"
+    },
+    {
+      "rank": 8,
+      "title": "북중 회담서 사라진 '비핵화'…한미 \"북핵 용인 가능성 없어\"",
+      "summary": "중국의 침묵에 대한 정부 대응과 높아진 북미 대화 문턱",
+      "article_count": 115,
+      "url": "https://newsboy.news/news/531047"
+    },
+    {
+      "rank": 9,
+      "title": "첫 국민주권의 날 맞은 이 대통령 “12·3 내란 가담자 철저히 단죄”",
+      "summary": "사회대개혁 가속화와 민주주의 수호 위한 개헌 추진",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/531048"
+    },
+    {
+      "rank": 10,
+      "title": "신한은행장에 김정남 '파격 발탁'…정상혁 행장은 신한투자증권으로",
+      "summary": "10개 자회사 중 6곳 CEO 교체와 증권 부문 시너지 강화 포석",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/531049"
+    }
+  ]
+}
