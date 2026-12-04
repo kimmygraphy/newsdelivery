@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-04",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-04T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "103조 원대 5차 국가철도망 청사진 공개…GTX 신설·숙원 대거 포함",
+      "summary": "연내 최종 확정 방침과 개별 사업별 예타·재원 확보 과제",
+      "article_count": 361,
+      "url": "https://newsboy.news/news/531973"
+    },
+    {
+      "rank": 2,
+      "title": "전국 법원장 46명 '조희대 탄핵 반대'…사법부 집단 반발 확산",
+      "summary": "여당의 탄핵안 보고 예고와 삼권분립 침해 논란",
+      "article_count": 217,
+      "url": "https://newsboy.news/news/531974"
+    },
+    {
+      "rank": 3,
+      "title": "젠슨 황 엔비디아 CEO, 美 상원서 칩 중국 밀반입·비공개 합의 인정",
+      "summary": "스파이 의혹 인물 기밀 미신고 파장과 트럼프의 지지 철회 시사",
+      "article_count": 203,
+      "url": "https://newsboy.news/news/531975"
+    },
+    {
+      "rank": 4,
+      "title": "6·3 지방선거 선거사범 1,947명 기소…도지사 3명 등 당선자 138명 재판행",
+      "summary": "벌금 100만 원 이상 확정 시 무더기 당선무효 갈림길",
+      "article_count": 145,
+      "url": "https://newsboy.news/news/531976"
+    },
+    {
+      "rank": 5,
+      "title": "한준호 행안부 장관 후보자 '학력 누락' 논란 확산에 커지는 사퇴 공방",
+      "summary": "과거 이력 불일치 의혹 증폭과 경찰 지휘 적격성을 둘러싼 여야 충돌",
+      "article_count": 128,
+      "url": "https://newsboy.news/news/531977"
+    },
+    {
+      "rank": 6,
+      "title": "KT, 임원·상무보 25% 축소…'빅테크 출신' 전면 배치와 AX 조직 개편",
+      "summary": "7개 부문 체제 복원과 B2B 수익화 중심 리더십 재편",
+      "article_count": 126,
+      "url": "https://newsboy.news/news/531978"
+    },
+    {
+      "rank": 7,
+      "title": "주한미군, '중·러 개입 차단 조직' 가동 및 연중 상시 훈련 전환 추진",
+      "summary": "한미 핵·재래식 통합 전담 J10 신설과 지휘통제 분산 배치",
+      "article_count": 101,
+      "url": "https://newsboy.news/news/531979"
+    },
+    {
+      "rank": 8,
+      "title": "‘오픈AI 쇼크’에 코스피 5%대 급락…양대 시장 매도 사이드카 발동",
+      "summary": "반도체 대장주 6%대 동반 급락과 외국인의 대규모 순매도 전환",
+      "article_count": 100,
+      "url": "https://newsboy.news/news/531980"
+    },
+    {
+      "rank": 9,
+      "title": "주말 전국에 여름 장맛비 수준 호우…최대 120㎜ 안팎 겨울비",
+      "summary": "배수구 막힘 침수 우려와 해안가 중심 강풍 대비 당부",
+      "article_count": 82,
+      "url": "https://newsboy.news/news/531981"
+    },
+    {
+      "rank": 10,
+      "title": "역대 최대로 막 올린 'AGF 2026'…신작 앞세운 게임사 서브컬처 정면승부",
+      "summary": "전년 대비 49% 급증한 106개사 참여와 이종 콘텐츠 산업으로의 외연 확장",
+      "article_count": 78,
+      "url": "https://newsboy.news/news/531982"
+    }
+  ]
+}
