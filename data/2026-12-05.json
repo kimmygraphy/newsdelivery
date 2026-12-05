@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-05T22:05:22+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "‘학력 누락 논란’ 한준호 행안부 장관 후보자, 중수청에 고발당해",
+      "summary": "야당의 사퇴 압박 및 추가 고발 검토에 맞선 여당의 단순 착오 엄호",
+      "article_count": 109,
+      "url": "https://newsboy.news/news/532264"
+    },
+    {
+      "rank": 2,
+      "title": "12월 주말 전국에 벼락 동반 호우…다음 주까지 장기 강수 예보",
+      "summary": "저지대 침수 우려와 해안 강풍특보 속 강원 산지 대설 전망",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/532265"
+    },
+    {
+      "rank": 3,
+      "title": "美 청문회서 ‘모른다’ 260번 반복한 젠슨 황, AI 칩 중국 밀반입 시인",
+      "summary": "안보 불감증 비판과 엔비디아 겨냥 규제 강화 움직임",
+      "article_count": 70,
+      "url": "https://newsboy.news/news/532266"
+    },
+    {
+      "rank": 4,
+      "title": "같은 날 영주 찾은 장동혁과 한동훈, 대여 규탄 속 엇갈린 통합 노선",
+      "summary": "지도부 중심 결집론과 제명 무효 소송을 둘러싼 복당 공방",
+      "article_count": 59,
+      "url": "https://newsboy.news/news/532267"
+    },
+    {
+      "rank": 5,
+      "title": "美 공군 F-16 호르무즈 해협 추락… 조종사는 무인정이 구조",
+      "summary": "무인수상정의 신속한 조종사 구조와 추락 원인을 둘러싼 미·이란 공방",
+      "article_count": 52,
+      "url": "https://newsboy.news/news/532268"
+    },
+    {
+      "rank": 6,
+      "title": "조희대 탄핵 두고 법원장들 단체 반발하자 여야 정면충돌",
+      "summary": "사법부 집단행동 논란과 탄핵 기각 책임 공방",
+      "article_count": 45,
+      "url": "https://newsboy.news/news/532269"
+    },
+    {
+      "rank": 7,
+      "title": "AI·양자컴 암호 해독 공포에 비트코인 5만 달러 붕괴",
+      "summary": "하루 실현손실 40억 달러 폭증과 과도한 패닉셀 논란",
+      "article_count": 41,
+      "url": "https://newsboy.news/news/532270"
+    },
+    {
+      "rank": 8,
+      "title": "\"美 공장 안 지으면 최대 300% 관세\"…트럼프, 한국 자동차 거론하며 압박",
+      "summary": "외교·안보 협상 지렛대로 제시된 초고율 관세와 1.5조 달러 국방예산 요구",
+      "article_count": 40,
+      "url": "https://newsboy.news/news/532271"
+    },
+    {
+      "rank": 9,
+      "title": "제천서 결혼 약속한 동거남 흉기 살해 후 서울로 도주한 30대 여성 자수",
+      "summary": "경찰의 범행 경위 집중 조사와 구속영장 신청 방침",
+      "article_count": 38,
+      "url": "https://newsboy.news/news/532272"
+    },
+    {
+      "rank": 10,
+      "title": "“머리카락에 카메라 숨겨 AI 커닝”…고교 내신 부정행위 의혹 글에 경찰 수사",
+      "summary": "경찰 IP 추적 착수와 기말고사 금속탐지기 도입 등 시험 관리 강화",
+      "article_count": 32,
+      "url": "https://newsboy.news/news/532273"
+    }
+  ]
+}
