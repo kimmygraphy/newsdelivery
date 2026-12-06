@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-06",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-06T22:05:19+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "\"무능·무기력\" 지도부 때린 정청래, '마이웨이' 선언에 與 내홍 격화",
+      "summary": "10대 개혁 과제 제시와 친명계 반발 속 격화하는 당내 권력투쟁",
+      "article_count": 129,
+      "url": "https://newsboy.news/news/532666"
+    },
+    {
+      "rank": 2,
+      "title": "한준호 학력 누락·과거 발언 논란 일파만파… 여야 공방 격화",
+      "summary": "학력 착오 해명 속 사퇴 촉구와 법적 대응 예고 맞서",
+      "article_count": 113,
+      "url": "https://newsboy.news/news/532667"
+    },
+    {
+      "rank": 3,
+      "title": "12월 대설 앞두고 전국 역대급 겨울 폭우…곳곳 일강수량 최고치 경신",
+      "summary": "낙뢰·우박 피해와 항공편 결항 속출 속 동해안 일대 추가 호우 예보",
+      "article_count": 88,
+      "url": "https://newsboy.news/news/532668"
+    },
+    {
+      "rank": 4,
+      "title": "이재명 대통령 부부 청와대 관저 입주 완료…1672일 만의 복귀",
+      "summary": "국정 컨트롤타워 기능의 완전한 회복과 한남동 관저 활용 방안 논의",
+      "article_count": 75,
+      "url": "https://newsboy.news/news/532669"
+    },
+    {
+      "rank": 5,
+      "title": "12월 역대급 '겨울 폭우'에 전국 강타…침수·고립·사고 속출",
+      "summary": "캠핑카 고립 구조와 간판 추락 부상부터 대규모 결항·정전까지 다중 피해",
+      "article_count": 62,
+      "url": "https://newsboy.news/news/532670"
+    },
+    {
+      "rank": 6,
+      "title": "5년간 20대만 실질임금 1.6% 감소…일자리 질 저하에 4050과 격차 확대",
+      "summary": "비정규직 급증과 법정 정년연장 추진 속 청년 고용 위축 우려",
+      "article_count": 58,
+      "url": "https://newsboy.news/news/532671"
+    },
+    {
+      "rank": 7,
+      "title": "‘연극계 거목’ 원로배우 이호재 별세… 향년 85세",
+      "summary": "마지막까지 지킨 무대와 국립극단 잔여 공연 잠정 중단",
+      "article_count": 51,
+      "url": "https://newsboy.news/news/532672"
+    },
+    {
+      "rank": 8,
+      "title": "젠슨 황, AI칩 중국 밀반출 시인…트럼프 '수출 수수료 25%' 폭로",
+      "summary": "재무보고 결함에 따른 분기보고서 제출 연기와 주주 집단소송 확산",
+      "article_count": 50,
+      "url": "https://newsboy.news/news/532673"
+    },
+    {
+      "rank": 9,
+      "title": "‘포트후드 총기 난사’ 니달 하산 총살형 집행…미군 81년 만",
+      "summary": "연방대법원의 집행 직전 기각과 생중계 논란 속 거센 공방",
+      "article_count": 49,
+      "url": "https://newsboy.news/news/532674"
+    },
+    {
+      "rank": 10,
+      "title": "세종 중학교 흉기살인 김건학, 사전 답사 3차례에 택배기사 위장까지 치밀한 범행 계획",
+      "summary": "신상공개 결정과 프로파일러 심리분석 거쳐 9일 공소청 송치 방침",
+      "article_count": 48,
+      "url": "https://newsboy.news/news/532675"
+    }
+  ]
+}
