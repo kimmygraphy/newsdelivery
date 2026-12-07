@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-07T22:05:26+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "한준호 학력·발언 논란 고개 숙였지만…사퇴 압박 속 청문회 '정면돌파'",
+      "summary": "야권의 자진 사퇴 요구와 여당의 청문회 소명 방침 대립",
+      "article_count": 208,
+      "url": "https://newsboy.news/news/533747"
+    },
+    {
+      "rank": 2,
+      "title": "사이버 공격에 멈춰 선 LG에너지솔루션…글로벌 공장 셧다운 뒤 순차 재가동",
+      "summary": "악성코드 활성화 전 선제 차단과 경찰·당국의 침해 원인 조사 착수",
+      "article_count": 197,
+      "url": "https://newsboy.news/news/533748"
+    },
+    {
+      "rank": 3,
+      "title": "정청래 \"무능 정당\" 비판에 김민석 \"분란 삼가야\"…민주당 계파 갈등 격화",
+      "summary": "지도부 쇄신안 수용 촉구와 당내 결속 강조 사이의 정면충돌",
+      "article_count": 184,
+      "url": "https://newsboy.news/news/533749"
+    },
+    {
+      "rank": 4,
+      "title": "세종 중학교 흉기 사건 후속…전국 모든 학교에 보안 전문인력 배치",
+      "summary": "스토킹 가해자 학교 접근금지 추진과 출입 통제·비상 대응 체계 구축",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/533750"
+    },
+    {
+      "rank": 5,
+      "title": "절기 '대설' 무색한 때아닌 겨울 폭우…강원 산지엔 30cm 폭설 예보",
+      "summary": "기록적 호우와 우박 피해 뒤 찾아올 영하권 급랭 한파",
+      "article_count": 100,
+      "url": "https://newsboy.news/news/533751"
+    },
+    {
+      "rank": 6,
+      "title": "'K-DEX 2026' 개막…AI·우주·무인 앞세운 차세대 K-방산 총출동",
+      "summary": "대드론 복합 방어망과 첨단 유·무인 복합전투체계 집약",
+      "article_count": 83,
+      "url": "https://newsboy.news/news/533752"
+    },
+    {
+      "rank": 7,
+      "title": "AI의 기존 암호체계 취약점 발견에 美 NSA '암호 해독 연구 중단' 요청",
+      "summary": "양자내성암호(PQC) 조기 전환 추진과 '선수집·후해독' 보안 위협",
+      "article_count": 70,
+      "url": "https://newsboy.news/news/533753"
+    },
+    {
+      "rank": 8,
+      "title": "1672일 만에 청와대 관저 복귀한 이재명 대통령, '직주일치' 첫 출근",
+      "summary": "51억 원 관저 정비·이사 비용 논란과 세부 내역 공개 공방",
+      "article_count": 67,
+      "url": "https://newsboy.news/news/533754"
+    },
+    {
+      "rank": 9,
+      "title": "\"대주주만 300% 웃돈\"…자본시장대전환위, 유진·다올證 인수 공개 저격",
+      "summary": "주주 불평등 지적과 100% 의무공개매수 도입을 둘러싼 시장 논란",
+      "article_count": 64,
+      "url": "https://newsboy.news/news/533755"
+    },
+    {
+      "rank": 10,
+      "title": "이스라엘 아이젠코트, 47석 ‘소수 정부’ 선언…네타냐후 19년 집권 종식 위기",
+      "summary": "아랍계 19석 외곽 지원과 7일 이내 의회 단순 다수결 표결",
+      "article_count": 63,
+      "url": "https://newsboy.news/news/533756"
+    }
+  ]
+}
