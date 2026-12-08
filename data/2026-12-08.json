@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-08",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-08T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵열차 출발시킨 민주당…250쪽 넘는 소추안 발의 수순",
+      "summary": "6대 사유 담은 방대한 탄핵안과 표결 방식을 둘러싼 당내외 격돌",
+      "article_count": 325,
+      "url": "https://newsboy.news/news/534899"
+    },
+    {
+      "rank": 2,
+      "title": "NHN페이코 600만 명 개인정보 유출…금융권 최대 규모 해킹 발생",
+      "summary": "데이터센터 취약점 악용 침해와 금융감독원 긴급 현장점검 착수",
+      "article_count": 143,
+      "url": "https://newsboy.news/news/534900"
+    },
+    {
+      "rank": 3,
+      "title": "한준호 '꼬꼬무' 거짓말 의혹 확산…학력·경력 논란에 정치권 격돌",
+      "summary": "야당의 전방위 사퇴 압박과 중수청 수사 착수 속 여야 공방",
+      "article_count": 130,
+      "url": "https://newsboy.news/news/534901"
+    },
+    {
+      "rank": 4,
+      "title": "李 대통령 중재 만찬에도… 김민석 '신천지 사과'와 정청래 '사진 유출 유감'",
+      "summary": "청와대 4선 회동 직후 불거진 비공식 사진 논란과 계파 갈등 재점화 조짐",
+      "article_count": 125,
+      "url": "https://newsboy.news/news/534902"
+    },
+    {
+      "rank": 5,
+      "title": "엔비디아 악재·테슬라 합병 무산 충격…뉴욕증시 일제히 급락",
+      "summary": "AI 투자 둔화 우려와 메모리 반도체 가격 정점론 확산",
+      "article_count": 96,
+      "url": "https://newsboy.news/news/534903"
+    },
+    {
+      "rank": 6,
+      "title": "정부, 촉법소년 연령 '만 13세 미만' 하향…70여 년 만에 법 개정 추진",
+      "summary": "만 13세 형사처벌 가능성과 소년원 과밀 등 교화 인프라 확충 과제",
+      "article_count": 88,
+      "url": "https://newsboy.news/news/534904"
+    },
+    {
+      "rank": 7,
+      "title": "사이버 공격에 멈춰 섰던 LG엔솔 글로벌 공장, 13곳 순차 재가동",
+      "summary": "수천억 원대 잠재적 매출 차질 우려와 정부 합동 보안 점검 착수",
+      "article_count": 87,
+      "url": "https://newsboy.news/news/534905"
+    },
+    {
+      "rank": 8,
+      "title": "전국 ‘겨울 장마’ 이어지는 가운데 강원 산지엔 대설·폭설 예보",
+      "summary": "무거운 습설에 따른 시설물 붕괴와 지반 약화 피해 우려",
+      "article_count": 84,
+      "url": "https://newsboy.news/news/534906"
+    },
+    {
+      "rank": 9,
+      "title": "대전서 30대 여성 납치 살해한 지성오 신상 공개…사흘 전 'AI 살해 검색'",
+      "summary": "우발적 살해 주장과 사전 검색 정황 속 경찰의 계획범죄 판단",
+      "article_count": 77,
+      "url": "https://newsboy.news/news/534907"
+    },
+    {
+      "rank": 10,
+      "title": "美 셧다운 위기 속 트럼프 \"해외 미군 철수\" 압박… 韓·日 파장 경고",
+      "summary": "이란전 작전 예산 갈등과 상·하원 처리 방식 충돌",
+      "article_count": 73,
+      "url": "https://newsboy.news/news/534908"
+    }
+  ]
+}
