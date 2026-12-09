@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-09",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-09T22:05:25+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "범여권 5당 '조희대 대법원장 탄핵소추안' 발의…국회 본회의 보고",
+      "summary": "6가지 소추 사유 명시와 국민의힘 전면 필리버스터 맞불",
+      "article_count": 459,
+      "url": "https://newsboy.news/news/536053"
+    },
+    {
+      "rank": 2,
+      "title": "서울 12월 최장 겨울비 이어져…강원 산간엔 최대 70㎝ 무거운 폭설",
+      "summary": "무거운 습설로 인한 시설물 붕괴 우려와 산행 자제 당부",
+      "article_count": 134,
+      "url": "https://newsboy.news/news/536054"
+    },
+    {
+      "rank": 3,
+      "title": "중1도 형사처벌 가능해진다…정부, 촉법소년 기준 13세 미만 하향 추진",
+      "summary": "행위 상응 처벌 논리와 낙인효과·예방 실효성 논란",
+      "article_count": 116,
+      "url": "https://newsboy.news/news/536055"
+    },
+    {
+      "rank": 4,
+      "title": "삼성전자, 미 냉각기업 모덱서스 19조원에 인수…역대 최대 규모 M&A",
+      "summary": "칠러·액체냉각 핵심 기술 확보와 글로벌 AI 공조 시장 공략",
+      "article_count": 115,
+      "url": "https://newsboy.news/news/536056"
+    },
+    {
+      "rank": 5,
+      "title": "2030년 6G 상용화 앞두고 정부·기업 '피지컬 AI' 선점 경쟁 돌입",
+      "summary": "단순 통신망서 AI·센싱 인프라로의 진화와 현장 로봇 실증",
+      "article_count": 108,
+      "url": "https://newsboy.news/news/536057"
+    },
+    {
+      "rank": 6,
+      "title": "한준호 행안부 장관 후보자 청문회 D-1…학력 누락 사과 속 '사퇴 vs 엄호' 격돌",
+      "summary": "야당의 동시 사퇴 압박과 여당의 방어 속 증인 없는 청문회 대치",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/536058"
+    },
+    {
+      "rank": 7,
+      "title": "먹는 임신중지약 '미프지미소' 국내 첫 허가… 헌법불합치 7년 만",
+      "summary": "도입 초기 2년간 병원 내 직접 투약 관리와 불법 유통 엄단",
+      "article_count": 103,
+      "url": "https://newsboy.news/news/536059"
+    },
+    {
+      "rank": 8,
+      "title": "육·해·공 무인전력 AI로 묶는다…K-방산·IT 기업 '소버린 국방 AI' 동맹",
+      "summary": "무인체계 단일 AI망 통합 운용과 2028년 국산 방산 반도체 시제품 생산 추진",
+      "article_count": 102,
+      "url": "https://newsboy.news/news/536060"
+    },
+    {
+      "rank": 9,
+      "title": "반도체 호황에 3분기 명목 GDP 47년 만에 최고…소득 4만 5000달러 눈앞",
+      "summary": "역대 최고 총저축률 속 민간소비 감소와 내수 격차 과제",
+      "article_count": 94,
+      "url": "https://newsboy.news/news/536061"
+    },
+    {
+      "rank": 10,
+      "title": "철도노조 10일 무기한 총파업 예고…KTX·수도권 전철 감축 비상",
+      "summary": "SR 통합 후 첫 파업 공백 우려 속 정부 비상수송체계 가동",
+      "article_count": 80,
+      "url": "https://newsboy.news/news/536062"
+    }
+  ]
+}
