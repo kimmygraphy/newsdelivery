@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-10T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "헌정사 첫 조희대 대법원장 탄핵안 가결…직무정지 속 헌재 심판 착수",
+      "summary": "천대엽 권한대행 체제 전환과 6가지 탄핵 사유 법리 공방",
+      "article_count": 538,
+      "url": "https://newsboy.news/news/537205"
+    },
+    {
+      "rank": 2,
+      "title": "사과와 번복으로 점철된 한준호 청문회… 허위 이력에 자질 논란 가중",
+      "summary": "피고발 이해충돌과 전문성 논란 속 번지는 임명 반대 여론",
+      "article_count": 307,
+      "url": "https://newsboy.news/news/537206"
+    },
+    {
+      "rank": 3,
+      "title": "미 연준, 기준금리 0.25%p 인상…내년 최소 두 차례 추가 긴축 시사",
+      "summary": "1.00%p로 벌어진 한미 금리차와 매파적 연준의 긴축 기조",
+      "article_count": 188,
+      "url": "https://newsboy.news/news/537207"
+    },
+    {
+      "rank": 4,
+      "title": "美 연준 긴축 경계감에도 반도체 훈풍에 코스피 5350선 반등",
+      "summary": "마이크론 급등과 브로드컴 호실적이 이끈 글로벌 증시 훈풍",
+      "article_count": 115,
+      "url": "https://newsboy.news/news/537208"
+    },
+    {
+      "rank": 5,
+      "title": "12월 이례적 '겨울장마'에 강원 75㎝ 폭설…내일 아침 대부분 그쳐",
+      "summary": "지면 결빙에 따른 도로 살얼음과 산사태 피해 주의",
+      "article_count": 110,
+      "url": "https://newsboy.news/news/537209"
+    },
+    {
+      "rank": 6,
+      "title": "메타 '뮤즈' 한국 상륙… 본격화한 AI 에이전트 시장 쟁탈전",
+      "summary": "국내 유통 제휴망 구축과 토종 스타트업·빅테크 전면전",
+      "article_count": 105,
+      "url": "https://newsboy.news/news/537210"
+    },
+    {
+      "rank": 7,
+      "title": "쉬워진 영어 1등급 3배 급증… 국어 하락에 상위권 수학 변별력 강화",
+      "summary": "사탐 쏠림 심화와 역대급 N수생 유입 속 정시 눈치작전 예고",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/537211"
+    },
+    {
+      "rank": 8,
+      "title": "코웨이 모바일 주문 시스템 해킹…고객 7만8000명 개인정보 유출",
+      "summary": "일부 결제 정보 노출에 따른 2차 피해 우려와 긴급 보안 조치",
+      "article_count": 88,
+      "url": "https://newsboy.news/news/537212"
+    },
+    {
+      "rank": 9,
+      "title": "조희대 대법원장 탄핵소추안 국회 가결…헌정사상 첫 사법부 수장 탄핵",
+      "summary": "의장실 앞 충돌로 의원 9명 부상 및 대법원장 직무 정지와 장외전 예고",
+      "article_count": 76,
+      "url": "https://newsboy.news/news/537213"
+    },
+    {
+      "rank": 10,
+      "title": "복귀한 엔비디아 젠슨 황, 연봉 1달러로 삭감…수천억대 보상도 포기",
+      "summary": "임원진 수백억대 특별 보너스와 수출 통제 위반 리스크 직면",
+      "article_count": 74,
+      "url": "https://newsboy.news/news/537214"
+    }
+  ]
+}
