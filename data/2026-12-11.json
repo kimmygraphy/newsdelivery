@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-11T22:05:20+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "헌정사 첫 대법원장 탄핵안 국회 가결… 조희대 직무정지 후폭풍",
+      "summary": "대학가 사법 독립 우려 성명 확산과 헌법재판소 심리 착수",
+      "article_count": 369,
+      "url": "https://newsboy.news/news/538128"
+    },
+    {
+      "rank": 2,
+      "title": "헌정사 첫 대법원장 탄핵안 가결…헌재 심판 착수",
+      "summary": "탄핵 사유 전면 부인과 권한대행 체제 속 사법 공백 우려",
+      "article_count": 238,
+      "url": "https://newsboy.news/news/538129"
+    },
+    {
+      "rank": 3,
+      "title": "한준호 청문회 후폭풍…이력 번복·전문성 논란에 범여권마저 사퇴 요구",
+      "summary": "과장 인정과 청문보고서 채택 거부 압박 속 커지는 청와대 고심",
+      "article_count": 206,
+      "url": "https://newsboy.news/news/538130"
+    },
+    {
+      "rank": 4,
+      "title": "AI 자금난과 연준 긴축 공포 겹쳐… 뉴욕 이어 코스피도 투매 폭락",
+      "summary": "코스피 매도 사이드카 발동과 반도체 대형주 급락 충격",
+      "article_count": 174,
+      "url": "https://newsboy.news/news/538131"
+    },
+    {
+      "rank": 5,
+      "title": "네타냐후 19년 장기 집권 종식…아이젠코트 신임 총리 정부 출범",
+      "summary": "5개 당 연합 소수 내각의 출범과 사법개혁 폐기 추진",
+      "article_count": 99,
+      "url": "https://newsboy.news/news/538132"
+    },
+    {
+      "rank": 6,
+      "title": "강금실 \"국정원장 되면 방미 우선 추진\"…친중 의혹엔 전면 반박",
+      "summary": "안보관 공방 속 비상계엄 연루 청산 및 한미 정보협력 강조",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/538133"
+    },
+    {
+      "rank": 7,
+      "title": "기록적 겨울비 멎자마자 영하권 추위…주말 도로 살얼음·빙판길 비상",
+      "summary": "13일 남부·제주부터 다시 비 예보와 다음 주 전국 눈·비 확대 전망",
+      "article_count": 77,
+      "url": "https://newsboy.news/news/538134"
+    },
+    {
+      "rank": 8,
+      "title": "약수역 사거리서 승용차 인도 돌진… 보행자 2명 숨져",
+      "summary": "60대 운전자 급발진 주장과 경찰의 교통사고처리특례법상 치사 혐의 입건",
+      "article_count": 65,
+      "url": "https://newsboy.news/news/538135"
+    },
+    {
+      "rank": 9,
+      "title": "앤트로픽 ‘클로드 듀엣’ 출격…글로벌·국내 빅테크 AI 에이전트 경쟁 가열",
+      "summary": "일상과 업무 영역 선점을 둘러싼 국내외 IT 기업들의 서비스 출시 격돌",
+      "article_count": 63,
+      "url": "https://newsboy.news/news/538136"
+    },
+    {
+      "rank": 10,
+      "title": "이재용 삼성 회장 장남 이지호 해군 중위, UAE 아크부대 파병 자원",
+      "summary": "미국 시민권 포기 후 임관한 통역장교의 8개월 중동 파견 결정",
+      "article_count": 59,
+      "url": "https://newsboy.news/news/538137"
+    }
+  ]
+}
