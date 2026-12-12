@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-12T22:05:22+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "헌정사 첫 조희대 대법원장 탄핵안 가결…직무 정지 속 거센 후폭풍",
+      "summary": "법관사회 집단 반발과 사법개혁 공방",
+      "article_count": 188,
+      "url": "https://newsboy.news/news/538439"
+    },
+    {
+      "rank": 2,
+      "title": "조희대 탄핵 가결에 대학가 반발 확산…사법부 독립 촉구 시국선언",
+      "summary": "삼권분립 훼손 우려와 학생사회의 연쇄 성명 발표",
+      "article_count": 122,
+      "url": "https://newsboy.news/news/538440"
+    },
+    {
+      "rank": 3,
+      "title": "일요일 남부·제주 비 시작…밤부터 강원 산지에 최대 30cm 대설",
+      "summary": "무거운 습설에 따른 시설물 피해 대비와 전국 강풍 주의",
+      "article_count": 65,
+      "url": "https://newsboy.news/news/538441"
+    },
+    {
+      "rank": 4,
+      "title": "한준호 '형님 문자' 논란에 야당 지명 철회 촉구…민주당 청문보고서 채택 고심",
+      "summary": "업무 자질 공방과 당내 신뢰 우려 속 14일 국회 행안위 보고서 채택 추진",
+      "article_count": 56,
+      "url": "https://newsboy.news/news/538442"
+    },
+    {
+      "rank": 5,
+      "title": "이재용 회장 장녀 이원주, 삼성 대신 미국 구글 본사 입사",
+      "summary": "데이터 과학자로 글로벌 빅테크서 독자 커리어 시작",
+      "article_count": 53,
+      "url": "https://newsboy.news/news/538443"
+    },
+    {
+      "rank": 6,
+      "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 털려",
+      "summary": "침해 경로 차단 및 당국 신고 속 비밀번호 변경 당부",
+      "article_count": 52,
+      "url": "https://newsboy.news/news/538444"
+    },
+    {
+      "rank": 7,
+      "title": "트럼프 중재로 러·우 연말연초 임시 휴전 추진, 포로 3404명 교환 합의",
+      "summary": "휴전 일정 둘러싼 양국 이견과 공습 지속 속 이행 불확실성",
+      "article_count": 42,
+      "url": "https://newsboy.news/news/538445"
+    },
+    {
+      "rank": 8,
+      "title": "회사 화장실서 쓰러진 금호타이어 1년 차 직원, 끝내 숨져",
+      "summary": "생전 상사 폭언 호소와 사내 괴롭힘 의혹에 경찰 조사 착수",
+      "article_count": 34,
+      "url": "https://newsboy.news/news/538446"
+    },
+    {
+      "rank": 9,
+      "title": "미 연방정부 셧다운 코앞 임시예산안 상원 통과…트럼프 서명만 남아",
+      "summary": "내년 3월까지 정부 예산 연장과 쟁점 조항 배제",
+      "article_count": 32,
+      "url": "https://newsboy.news/news/538447"
+    },
+    {
+      "rank": 10,
+      "title": "세계 최고령이자 英 역대 최장수 인물 에설 케이터럼 117세로 별세",
+      "summary": "1909년생 마지막 생존자의 타계와 긍정의 장수 철학",
+      "article_count": 27,
+      "url": "https://newsboy.news/news/538448"
+    }
+  ]
+}
