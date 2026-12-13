@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-13T22:05:19+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "'조희대 탄핵' 가결에 여야 총력 여론전…\"사법부 장악\" vs \"책임 추궁\"",
+      "summary": "장외투쟁 나선 야권의 헌재 압박과 의원직 총사퇴 격론",
+      "article_count": 240,
+      "url": "https://newsboy.news/news/538852"
+    },
+    {
+      "rank": 2,
+      "title": "\"대법원장 탄핵 우려\" 대학가 시국선언 일파만파… 학내 찬반 격돌",
+      "summary": "거리 집회 예고와 정치권 공방 속 불붙은 학내 대표성 논쟁",
+      "article_count": 152,
+      "url": "https://newsboy.news/news/538853"
+    },
+    {
+      "rank": 3,
+      "title": "이 대통령·한준호 26분 간격 '허위사실 엄벌' 경고…정면돌파 속 정국 급랭",
+      "summary": "야권의 사퇴 촉구와 14일 국회 청문보고서 채택을 둘러싼 여야 충돌",
+      "article_count": 112,
+      "url": "https://newsboy.news/news/538854"
+    },
+    {
+      "rank": 4,
+      "title": "13일 밤부터 강원 산지에 또 폭설…최대 40cm 이상 쌓인다",
+      "summary": "무거운 습설로 인한 시설물 붕괴 위험과 전국 비·강풍 주의",
+      "article_count": 82,
+      "url": "https://newsboy.news/news/538855"
+    },
+    {
+      "rank": 5,
+      "title": "헌재, 조희대 탄핵심판 심리 착수…전국 21개 법원 판사회의 소집",
+      "summary": "6월 정년퇴임 전 선고 여부와 사법부 집단 대응 기류",
+      "article_count": 76,
+      "url": "https://newsboy.news/news/538856"
+    },
+    {
+      "rank": 6,
+      "title": "\"중대 비리 없다\" 與 한준호 임명 촉구…'부적합 54%' 여론 속 정면 돌파",
+      "summary": "야권의 자진 사퇴 요구와 14일 행안위 청문보고서 채택 분수령",
+      "article_count": 72,
+      "url": "https://newsboy.news/news/538857"
+    },
+    {
+      "rank": 7,
+      "title": "삼성전자, 글로벌 전략협의회 개최…에이전틱 AI·차세대 HBM으로 미래 승부수",
+      "summary": "214조원 실탄 앞세운 대형 M&A와 NPU 반도체 생태계 확장",
+      "article_count": 71,
+      "url": "https://newsboy.news/news/538858"
+    },
+    {
+      "rank": 8,
+      "title": "술자리서 “왜 반말해” 흉기 휘둘러…여성 2명 사망·1명 중상",
+      "summary": "현행범 체포된 50대 남성에 대한 살인 혐의 구속영장 신청 방침",
+      "article_count": 63,
+      "url": "https://newsboy.news/news/538859"
+    },
+    {
+      "rank": 9,
+      "title": "마이애미 G20서 트럼프·시진핑 만찬…'무역 휴전' 연장 담판",
+      "summary": "추가 관세 갈림길 속 통상 신경전과 다자외교 난기류",
+      "article_count": 41,
+      "url": "https://newsboy.news/news/538860"
+    },
+    {
+      "rank": 10,
+      "title": "상위 20% 순자산 16억 원 돌파…전체 가계 순자산 65.5% 집중",
+      "summary": "역대 최고치 기록한 자산 불평등 지표와 커지는 수도권·지방 격차",
+      "article_count": 33,
+      "url": "https://newsboy.news/news/538861"
+    }
+  ]
+}
