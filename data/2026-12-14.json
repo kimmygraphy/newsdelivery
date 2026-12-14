@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-14T22:05:30+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "이 대통령, 야당 반발 속 한준호 임명 재가…여야 대립 격화",
+      "summary": "청문보고서 채택 4시간 만의 전격 승인과 거세지는 야권 공세",
+      "article_count": 328,
+      "url": "https://newsboy.news/news/539916"
+    },
+    {
+      "rank": 2,
+      "title": "헌재, 조희대 대법원장 탄핵심판 착수…사법부 전반에 거센 반발",
+      "summary": "대리인단 맞대응과 일선 판사들의 사법권 독립 침해 우려",
+      "article_count": 327,
+      "url": "https://newsboy.news/news/539917"
+    },
+    {
+      "rank": 3,
+      "title": "대학가·법학계 '대법원장 탄핵 규탄' 확산…국민의힘 장외투쟁 돌입",
+      "summary": "국회 일정 전면 보이콧과 여당의 국민 배당을 통한 국면 전환 모색",
+      "article_count": 142,
+      "url": "https://newsboy.news/news/539918"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 탄핵 가결 후폭풍에 대학가 시국선언 확산과 찬반 갈등",
+      "summary": "전국 로스쿨 재학생들의 사법부 독립 훼손 우려 성명과 학내 충돌",
+      "article_count": 124,
+      "url": "https://newsboy.news/news/539919"
+    },
+    {
+      "rank": 5,
+      "title": "감사원 \"유승민 딸 인천대 교수 임용 청탁 확인\"…유 전 의원 \"정치보복\"",
+      "summary": "심사 점수 왜곡 확인에 따른 심사위원 중징계 요구와 임용 유지 방침",
+      "article_count": 96,
+      "url": "https://newsboy.news/news/539920"
+    },
+    {
+      "rank": 6,
+      "title": "강원 산지에 최고 30㎝ 이상 폭설 예보…일부 1m 넘게 누적",
+      "summary": "무거운 습설에 따른 시설물 붕괴 위험과 주 후반 영하권 추위 예보",
+      "article_count": 95,
+      "url": "https://newsboy.news/news/539921"
+    },
+    {
+      "rank": 7,
+      "title": "대법원, '계엄 단전·단수 지시' 이상민 징역 9년 확정…내란 첫 결론",
+      "summary": "미실행 단전·단수의 내란 인정과 직권남용 혐의 무죄 확정",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/539922"
+    },
+    {
+      "rank": 8,
+      "title": "정년 65세 연장 입법 둘러싼 충돌…\"청년 취업 절벽\" vs \"소비·재정 개선\"",
+      "summary": "경제계의 입법 중단 촉구와 실효성 분석을 둘러싼 공방",
+      "article_count": 81,
+      "url": "https://newsboy.news/news/539923"
+    },
+    {
+      "rank": 9,
+      "title": "막 오른 마이애미 G20 정상회의…트럼프 \"이재명 대통령 만날 것\"",
+      "summary": "핵잠 건조·통상 현안 조율과 미·중 무역 휴전 연장 분수령",
+      "article_count": 73,
+      "url": "https://newsboy.news/news/539924"
+    },
+    {
+      "rank": 10,
+      "title": "끊이지 않는 '메모리 정점론'…월가 눈높이 하향에 국내 업계는 정면 반박",
+      "summary": "장기 공급계약 기반의 비중 유지와 마이크론 실적 시험대",
+      "article_count": 63,
+      "url": "https://newsboy.news/news/539925"
+    }
+  ]
+}
