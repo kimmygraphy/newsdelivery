@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-15",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-15T22:05:20+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "헌정사 첫 조희대 대법원장 탄핵심판 본격화… 심리 절차와 공정성 시험대",
+      "summary": "29일 첫 변론준비기일 지정과 이해충돌 공방 속 사법 독립성 논란",
+      "article_count": 162,
+      "url": "https://newsboy.news/news/541093"
+    },
+    {
+      "rank": 2,
+      "title": "외국인 2조 8000억 매도 폭탄…코스피, 장중 5000선 붕괴 뒤 턱걸이 마감",
+      "summary": "글로벌 AI 투자 불안과 대형 반도체주 수급 공백 우려",
+      "article_count": 159,
+      "url": "https://newsboy.news/news/541094"
+    },
+    {
+      "rank": 3,
+      "title": "조희대 대법원장 탄핵안 가결에 국힘 출퇴근길 총력전…여야 대립 전국 확산",
+      "summary": "헌재 기각 촉구 장외투쟁과 지방의회 충돌 및 360㎞ 도보행진 예고",
+      "article_count": 150,
+      "url": "https://newsboy.news/news/541095"
+    },
+    {
+      "rank": 4,
+      "title": "대학가 덮친 ‘조희대 탄핵’ 반대 시국선언… 與 설득전 속 폄훼 논란",
+      "summary": "전담 소통위 신설과 당내 신중론 속 격화하는 여야 여론전",
+      "article_count": 147,
+      "url": "https://newsboy.news/news/541096"
+    },
+    {
+      "rank": 5,
+      "title": "'취임 첫날' 한준호 행안부 장관 \"무거운 책임감, 실적으로 입증\"",
+      "summary": "별도 취임식 대신 한파 점검 등 재난안전 현장 행보",
+      "article_count": 126,
+      "url": "https://newsboy.news/news/541097"
+    },
+    {
+      "rank": 6,
+      "title": "전화·카톡으로 쓰는 무료 '모두의 AI' 첫날, 접속 폭주에 답변 지연 등 진통",
+      "summary": "초기 접속 장애 정상화와 답변 신뢰성 확보 과제",
+      "article_count": 120,
+      "url": "https://newsboy.news/news/541098"
+    },
+    {
+      "rank": 7,
+      "title": "권익위 2026 종합청렴도 발표… 충남도 9년 만에 1등급·부산교육청 사상 첫 최고 등급",
+      "summary": "전국 공공기관 570곳 대상 평가 결과와 기관별 엇갈린 성적표",
+      "article_count": 120,
+      "url": "https://newsboy.news/news/541099"
+    },
+    {
+      "rank": 8,
+      "title": "SK AX·메가존클라우드, 앤트로픽 ‘클로드’ 공식 리셀러 참여로 AI 사업 본격화",
+      "summary": "아마존 베드록 기반 모델 공급과 엔터프라이즈 전담 기술 지원 체계 구축",
+      "article_count": 111,
+      "url": "https://newsboy.news/news/541100"
+    },
+    {
+      "rank": 9,
+      "title": "한은 \"고물가 장기화\" 경고…물가 2% 수렴 확신 때까지 긴축 대응",
+      "summary": "전방위 가격 인상 확산과 물가안정목표 수렴을 위한 통화 긴축 유지",
+      "article_count": 98,
+      "url": "https://newsboy.news/news/541101"
+    },
+    {
+      "rank": 10,
+      "title": "내년 공시가격 서울 중심 상승… 초고가 주택 보유세 40%대 급증 전망",
+      "summary": "시세반영률 동결 속 실거주 1주택자와 초고가 주택 간 세 부담 양극화",
+      "article_count": 84,
+      "url": "https://newsboy.news/news/541102"
+    }
+  ]
+}
