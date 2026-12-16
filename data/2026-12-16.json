@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-16T22:05:35+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "도로망 확충에 79.7조 원 투입…간선도로 늘리고 지방 투자에 95% 쏟는다",
+      "summary": "신규 고속도로 사업비 95% 지방 배정 및 국가간선망 8426㎞ 확충",
+      "article_count": 194,
+      "url": "https://newsboy.news/news/542249"
+    },
+    {
+      "rank": 2,
+      "title": "트럼프 '겨울 백악관' 찾는 이 대통령, 18일 네 번째 한미정상회담",
+      "summary": "핵잠 협상 가속과 조선·통상 조율에 집중될 소인수 담판",
+      "article_count": 163,
+      "url": "https://newsboy.news/news/542250"
+    },
+    {
+      "rank": 3,
+      "title": "조희대 대법원장 탄핵 가결 후폭풍…與 '87쪽 반박' 맞불에 각계 반발 확산",
+      "summary": "민주당의 탄핵 당위성 홍보와 삼권분립 훼손 우려를 둘러싼 공방",
+      "article_count": 155,
+      "url": "https://newsboy.news/news/542251"
+    },
+    {
+      "rank": 4,
+      "title": "미 근원 물가 급등과 엔비디아 신저가 추락에 뉴욕증시 일제히 급락",
+      "summary": "연준 추가 금리 인상 공포와 인공지능 투자 회의론의 동시 확산",
+      "article_count": 135,
+      "url": "https://newsboy.news/news/542252"
+    },
+    {
+      "rank": 5,
+      "title": "조희대 대법원장 탄핵 후폭풍…현직 법원장 첫 사의에 사법부 반발 확산",
+      "summary": "재판 독립 침해 우려와 헌재 심판 본격화 속 21일 법관대표회의 소집",
+      "article_count": 110,
+      "url": "https://newsboy.news/news/542253"
+    },
+    {
+      "rank": 6,
+      "title": "올해 네 번째 마주 앉은 미·중 정상…中 “반도체 수출 확대 합의”",
+      "summary": "무역 휴전 연장 미발표와 대만·한반도 현안 논의",
+      "article_count": 107,
+      "url": "https://newsboy.news/news/542254"
+    },
+    {
+      "rank": 7,
+      "title": "서울 서대문구 빌라 새벽 화재로 7명 부상…'담뱃불 실화 혐의' 20대 입건",
+      "summary": "20대 여성 입주민 중실화 혐의 입건과 현장 합동감식 계획",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/542255"
+    },
+    {
+      "rank": 8,
+      "title": "17일 오전까지 전국 눈·비 뒤 강풍…강원 산지 최고 15cm 이상 폭설",
+      "summary": "출근길 도로 살얼음 주의와 강풍 뒤 영하권 급랭",
+      "article_count": 79,
+      "url": "https://newsboy.news/news/542256"
+    },
+    {
+      "rank": 9,
+      "title": "11월 취업자 증가폭 9만 명대로 축소…청년 고용 한파 49개월째 지속",
+      "summary": "내수 업종 부진과 임시·일용직 타격 속 정부 맞춤형 일자리 대책 연내 발표",
+      "article_count": 77,
+      "url": "https://newsboy.news/news/542257"
+    },
+    {
+      "rank": 10,
+      "title": "한국은행 지방 이전 추진에 신현송 총재 “심장 떼어내는 격” 정면 반발",
+      "summary": "노조의 불법 행정 규탄 시위와 한은법 개정 필수 쟁점",
+      "article_count": 72,
+      "url": "https://newsboy.news/news/542258"
+    }
+  ]
+}
