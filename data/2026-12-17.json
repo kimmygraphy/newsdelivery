@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-17",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-17T22:05:21+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵에 '결집용' 정청래 발언 일파만파…김민석 반박 속 여야 격돌",
+      "summary": "보복 탄핵 규탄한 국민의힘과 청년층 반발 속 민주당 수습책 난항",
+      "article_count": 249,
+      "url": "https://newsboy.news/news/543387"
+    },
+    {
+      "rank": 2,
+      "title": "조희대 대법원장 탄핵에 법관 줄사표… 헌재는 첫 평의 착수",
+      "summary": "사법부 내 반발 확산과 대법원 권한대행 체제 본격화",
+      "article_count": 205,
+      "url": "https://newsboy.news/news/543388"
+    },
+    {
+      "rank": 3,
+      "title": "한국은행 세종 이전설에 전·현직 총재와 노사 반발…창립 76년 만에 파업 추진",
+      "summary": "중앙은행 독립성 훼손 우려와 한은법 개정을 둘러싼 대립",
+      "article_count": 167,
+      "url": "https://newsboy.news/news/543389"
+    },
+    {
+      "rank": 4,
+      "title": "‘면직 처분’ 박상용 전 검사, 조작기소 특검법 위헌이라며 헌법소원 청구",
+      "summary": "정직 청구 뒤집힌 중징계 의결 논란과 전·현직 검사들의 집단 대응",
+      "article_count": 147,
+      "url": "https://newsboy.news/news/543390"
+    },
+    {
+      "rank": 5,
+      "title": "미국 반도체주 훈풍에 뉴욕증시 반등…코스피 5100선 회복",
+      "summary": "대규모 메모리 공급 계약과 인공지능 규제 불확실성 완화",
+      "article_count": 129,
+      "url": "https://newsboy.news/news/543391"
+    },
+    {
+      "rank": 6,
+      "title": "우리은행·SC제일은행도 해킹 피해…4대 시중은행 모두 뚫려",
+      "summary": "1만 4천여 건 유출에 따른 시스템 긴급 폐쇄와 보안 점검 착수",
+      "article_count": 119,
+      "url": "https://newsboy.news/news/543392"
+    },
+    {
+      "rank": 7,
+      "title": "북서쪽 찬 공기 남하로 아침 기온 뚝…중부 내륙 중심 영하권 추위 본격화",
+      "summary": "주말 전국 눈·비 확대와 남부 평지 적설 가능성",
+      "article_count": 90,
+      "url": "https://newsboy.news/news/543393"
+    },
+    {
+      "rank": 8,
+      "title": "이 대통령, 임웅순 외교장관 임명 재가…정상회담 배석차 당일 방미",
+      "summary": "외교 수장 공백 방지와 마러라고 한미 정상회담 배석 추진",
+      "article_count": 88,
+      "url": "https://newsboy.news/news/543394"
+    },
+    {
+      "rank": 9,
+      "title": "트럼프 \"비첨단 반도체 대중 협력\" 시사…중국은 무역전쟁 휴전 연장 발표",
+      "summary": "안보 의제 폭넓은 논의 속 구체적 휴전 기간과 대만 해법 시각차",
+      "article_count": 80,
+      "url": "https://newsboy.news/news/543395"
+    },
+    {
+      "rank": 10,
+      "title": "한준호 행안부 장관 취임식…\"시급한 민생 과제 100일 내 해결\"",
+      "summary": "재정분권 TF 가동과 4대 핵심 정책 추진 구상",
+      "article_count": 72,
+      "url": "https://newsboy.news/news/543396"
+    }
+  ]
+}
