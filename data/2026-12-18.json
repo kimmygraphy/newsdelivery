@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-18",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-18T22:05:28+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "국회서 조희대 대법원장 탄핵안 가결, 전국 법원 판사회의 유감 표명 확산",
+      "summary": "법원 절반 이상 반발과 헌재 심판 절차 본격 착수",
+      "article_count": 223,
+      "url": "https://newsboy.news/news/544341"
+    },
+    {
+      "rank": 2,
+      "title": "새벽 광장에 모인 고려대생들… '대법원장 탄핵 규탄' 첫 학생총회 가결",
+      "summary": "98.4% 압도적 찬성과 중앙운영위 후속 조치 위임",
+      "article_count": 165,
+      "url": "https://newsboy.news/news/544342"
+    },
+    {
+      "rank": 3,
+      "title": "거리로 나온 한국은행…본점 지방 이전 논란에 당정 “파업 거론 과해” 직격",
+      "summary": "중앙은행 독립성 침해 우려와 본점 소재지 법 개정 쟁점",
+      "article_count": 151,
+      "url": "https://newsboy.news/news/544343"
+    },
+    {
+      "rank": 4,
+      "title": "민주당 지도부 면전서 쏟아진 쓴소리, 대법원장 탄핵 역풍에 내홍 격화",
+      "summary": "호남 중진의 공개 질타와 헌재 기각 시 지도부 거취 책임론 대두",
+      "article_count": 122,
+      "url": "https://newsboy.news/news/544344"
+    },
+    {
+      "rank": 5,
+      "title": "한·페루 정상회담, 2조원대 잠수함 공동건조와 상선 협력으로 방산 외연 확장",
+      "summary": "핵심광물 공급망 확보와 FTA 현대화 등 전방위 경제 협력 격상",
+      "article_count": 121,
+      "url": "https://newsboy.news/news/544345"
+    },
+    {
+      "rank": 6,
+      "title": "\"기각되면 정치적 책임져야\"…대법원장 탄핵에 분출한 대학가 쓴소리",
+      "summary": "고려대 학생총회의 규탄 결의안 가결과 여당의 청년 소통 행보",
+      "article_count": 101,
+      "url": "https://newsboy.news/news/544346"
+    },
+    {
+      "rank": 7,
+      "title": "평택 위험물 창고 대형 선반 붕괴로 작업자 2명 숨져",
+      "summary": "경찰 안전관리 위반 수사 및 고용노동부 특별감독 착수",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/544347"
+    },
+    {
+      "rank": 8,
+      "title": "AI가 검색부터 결제까지…정부, 'AI 에이전트' 실증 본격 착수",
+      "summary": "거래 오류 책임 규명과 사전 안전성 검증 체계 구축",
+      "article_count": 85,
+      "url": "https://newsboy.news/news/544348"
+    },
+    {
+      "rank": 9,
+      "title": "북서쪽 찬 공기에 주말 영하 8도 한파…일요일 강원 산지 20cm 폭설",
+      "summary": "무거운 습설에 따른 시설물 붕괴 위험과 도로 살얼음 주의 당부",
+      "article_count": 80,
+      "url": "https://newsboy.news/news/544349"
+    },
+    {
+      "rank": 10,
+      "title": "공정위, 2026년 공정거래 자율준수 평가 발표…42개사 우수기업 선정",
+      "summary": "과징금 감경과 직권조사 면제 등 우수기업 대상 법적 혜택 부여",
+      "article_count": 77,
+      "url": "https://newsboy.news/news/544350"
+    }
+  ]
+}
