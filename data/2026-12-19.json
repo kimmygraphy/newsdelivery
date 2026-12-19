@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-19",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-19T22:05:24+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "트럼프, 무역적자에 \"주한미군 철수\" 압박…이 대통령 \"자체 방어\" 맞서",
+      "summary": "대규모 대미 투자 발표에도 합의문 부재와 남겨진 안보 실무협의 과제",
+      "article_count": 266,
+      "url": "https://newsboy.news/news/544652"
+    },
+    {
+      "rank": 2,
+      "title": "이 대통령 한은 지방이전 협조 요구에 노조 총파업 추진과 야당 반발 격화",
+      "summary": "중앙은행 신뢰도 훼손 우려와 한은법 개정 쟁점",
+      "article_count": 87,
+      "url": "https://newsboy.news/news/544653"
+    },
+    {
+      "rank": 3,
+      "title": "고려대 가결 이어 서울대·연세대 확산…대학가 ‘대법원장 탄핵 규탄’ 학생총회 결집",
+      "summary": "수도권 주요 대학 연서명 요건 충족과 전국 과학기술원 시국선언 등 연대 대응",
+      "article_count": 86,
+      "url": "https://newsboy.news/news/544654"
+    },
+    {
+      "rank": 4,
+      "title": "주말 영하권 추위 속 강원 산지 최대 30㎝ 폭설 예보",
+      "summary": "습설 피해 우려와 월요일 출근길 도로 살얼음 비상",
+      "article_count": 69,
+      "url": "https://newsboy.news/news/544655"
+    },
+    {
+      "rank": 5,
+      "title": "대전 6층 숙박시설서 불…30대 여성 의식불명 등 30여 명 사상",
+      "summary": "정부 가용 인력 총동원 긴급 지시와 전열기 발화 원인 규명 착수",
+      "article_count": 67,
+      "url": "https://newsboy.news/news/544656"
+    },
+    {
+      "rank": 6,
+      "title": "마러라고 사적 공간서 2시간 담판…소시지 곁들인 파격 한미 정상회담",
+      "summary": "미측 상무장관 돌발 배석과 무역적자·주한미군 비용 압박 속 골프 회동 불발",
+      "article_count": 67,
+      "url": "https://newsboy.news/news/544657"
+    },
+    {
+      "rank": 7,
+      "title": "민주당 법사위원 작심 사과, 조희대 대법원장 탄핵 후폭풍에 당내 책임론 확산",
+      "summary": "대학가 거센 반발과 지지율 동반 하락 속 번지는 여당 지도부 쇄신 요구",
+      "article_count": 51,
+      "url": "https://newsboy.news/news/544658"
+    },
+    {
+      "rank": 8,
+      "title": "선배 여경 성추행·상해 입힌 30대 여경, 항소심서도 징역 3년",
+      "summary": "범행 부인에 따른 2차 피해와 법원의 원심 실형 유지",
+      "article_count": 39,
+      "url": "https://newsboy.news/news/544659"
+    },
+    {
+      "rank": 9,
+      "title": "중국서 11년 만에 메르스 발생…원인 불명 폐렴 3명 확진·1명 사망",
+      "summary": "감염 경로 미확인 속 긴급 역학조사와 밀접 접촉자 감시 착수",
+      "article_count": 19,
+      "url": "https://newsboy.news/news/544660"
+    },
+    {
+      "rank": 10,
+      "title": "美 상무부, 메가스피드 인니 법인 등 47곳 블랙리스트 지정… 韓 기업도 포함",
+      "summary": "AI 반도체 대중 우회 공급 차단과 첨단 품목 수출 허가 거부 원칙 적용",
+      "article_count": 17,
+      "url": "https://newsboy.news/news/544661"
+    }
+  ]
+}
