@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-20",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-20T22:05:25+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵 정당성 강조한 김민석과 총력 여론전 나선 국민의힘",
+      "summary": "대법원장 탄핵 심판 본격화 속 격화하는 여야 대치",
+      "article_count": 204,
+      "url": "https://newsboy.news/news/545053"
+    },
+    {
+      "rank": 2,
+      "title": "李 대통령 \"한은도 예외 없다\"… 대구·세종 이전 압박에 갈등 고조",
+      "summary": "신인도 훼손 우려와 총파업 찬반투표 속 한은법 개정 쟁점 부각",
+      "article_count": 129,
+      "url": "https://newsboy.news/news/545054"
+    },
+    {
+      "rank": 3,
+      "title": "트럼프 주한미군 철수 압박 속 안보 협의 재개…마러라고 회담 후폭풍",
+      "summary": "100억 달러 투자 이행 뒤 커진 통상 청구서와 여야 외교 공방",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/545055"
+    },
+    {
+      "rank": 4,
+      "title": "서울대·연대·부산대도 총회 소집… '대법원장 탄핵 규탄' 전국 확산",
+      "summary": "종강 맞물린 정족수 충족 여부와 연대 행동 확산 시험대",
+      "article_count": 102,
+      "url": "https://newsboy.news/news/545056"
+    },
+    {
+      "rank": 5,
+      "title": "조희대 탄핵심판 대리인단 진용 완성…'소추권 남용' 대 '사법권 침해' 정면충돌",
+      "summary": "21일 첫 답변서 제출과 29일 변론준비기일 등 본격화된 심판 일정",
+      "article_count": 98,
+      "url": "https://newsboy.news/news/545057"
+    },
+    {
+      "rank": 6,
+      "title": "전국 영하권 강추위에 동쪽 최고 30cm 폭설…포항·경주 대설주의보",
+      "summary": "도로 살얼음 결빙 위험과 무거운 습설 피해 대비",
+      "article_count": 85,
+      "url": "https://newsboy.news/news/545058"
+    },
+    {
+      "rank": 7,
+      "title": "외국인 12조 폭풍 매도에도 5150선 지켜낸 코스피, 연말 산타랠리 올까",
+      "summary": "수급 공백 우려와 대외 거시지표 발표 앞둔 연말 증시 분수령",
+      "article_count": 46,
+      "url": "https://newsboy.news/news/545059"
+    },
+    {
+      "rank": 8,
+      "title": "비대면 진료 24일 정식 시행…초진 처방 7일 묶고 재진 규제 푼다",
+      "summary": "초·재진 세부 기준 확정과 6개월 계도기간 운영",
+      "article_count": 46,
+      "url": "https://newsboy.news/news/545060"
+    },
+    {
+      "rank": 9,
+      "title": "LG전자, CES 2027서 990g 초경량 16형 'LG 그램 프로' 공개",
+      "summary": "에어로카본 신소재 적용과 자체 온디바이스 AI 탑재",
+      "article_count": 41,
+      "url": "https://newsboy.news/news/545061"
+    },
+    {
+      "rank": 10,
+      "title": "서울 도심 재개발 7585가구 심의 통과…인천 제물포역선 도심복합사업 첫 착공",
+      "summary": "용적률 완화와 공공·리츠 협력을 통한 수도권 주택 공급 본격화",
+      "article_count": 40,
+      "url": "https://newsboy.news/news/545062"
+    }
+  ]
+}
