@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-21",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-21T22:05:27+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "\"탄핵소추권 남용\" 각하 요구한 조희대 대법원장…사법부 격랑",
+      "summary": "직무정지 효력정지 신청 검토와 각급 법원장 인사 차질",
+      "article_count": 398,
+      "url": "https://newsboy.news/news/546131"
+    },
+    {
+      "rank": 2,
+      "title": "조희대 대법원장 탄핵 후폭풍, 대학가·법원 반발 확산 속 야권 공조 투쟁",
+      "summary": "야당의 국회 일정 보이콧·필리버스터와 여당 탄핵 대리인단의 법적 대응",
+      "article_count": 169,
+      "url": "https://newsboy.news/news/546132"
+    },
+    {
+      "rank": 3,
+      "title": "최민희 '당원권 정지 2년' 확정… 최고위원직 박탈·총선 출마 불가",
+      "summary": "친청계의 '정치적 사형선고' 반발과 계파 갈등 격화",
+      "article_count": 168,
+      "url": "https://newsboy.news/news/546133"
+    },
+    {
+      "rank": 4,
+      "title": "\"조희대 대법원장 탄핵 규탄\"…전국 대학가 학생총회·집회 확산",
+      "summary": "23일 신촌 5천 명 총궐기와 국회 행진 예고",
+      "article_count": 156,
+      "url": "https://newsboy.news/news/546134"
+    },
+    {
+      "rank": 5,
+      "title": "'파견검사 0명' 조작기소 특검 출범… 논란 속 증거·절차 수사 선언",
+      "summary": "극심한 인력난과 이해충돌·위헌 시비 속 수사 개시",
+      "article_count": 96,
+      "url": "https://newsboy.news/news/546135"
+    },
+    {
+      "rank": 6,
+      "title": "정부 “한은도 예외 없다” 지방 이전 추진…노조는 총파업 예고 맞불",
+      "summary": "1조 원대 이전 비용 논란과 한국은행법 개정 쟁점",
+      "article_count": 86,
+      "url": "https://newsboy.news/news/546136"
+    },
+    {
+      "rank": 7,
+      "title": "현역병 대신 3년 복무… 당정, '선택적 모병제' 기술부사관 신설 추진",
+      "summary": "단기복무 장려금 인상과 내년 하반기 3000명 선발 계획",
+      "article_count": 84,
+      "url": "https://newsboy.news/news/546137"
+    },
+    {
+      "rank": 8,
+      "title": "성탄절 지나면 북쪽 찬 공기 유입…주말 서울 영하 10도 강추위",
+      "summary": "주 중반 중서부 미세먼지와 빙판길 결빙 사고 주의",
+      "article_count": 79,
+      "url": "https://newsboy.news/news/546138"
+    },
+    {
+      "rank": 9,
+      "title": "이찬진 금감원장 \"단일종목 레버리지 ETF 상폐 논의…투자자 보호책 마련\"",
+      "summary": "반복 침해 금융사 제재 검토와 금감원 지방 이전 반대 입장 확인",
+      "article_count": 62,
+      "url": "https://newsboy.news/news/546139"
+    },
+    {
+      "rank": 10,
+      "title": "기관 1조원대 순매수에 코스피 2.72% 급등…5300선 턱밑 마감",
+      "summary": "현대차·삼성전자 등 대형주 동반 급등과 美 물가지표 등 연말 주요 변수",
+      "article_count": 60,
+      "url": "https://newsboy.news/news/546140"
+    }
+  ]
+}
