@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-22",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-22T22:05:28+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵 규탄 대학가 확산에 민주당 '소통' 진화…내부선 철회론 분출",
+      "summary": "여당 내부의 탄핵안 철회 충돌과 지도부의 선 긋기",
+      "article_count": 379,
+      "url": "https://newsboy.news/news/547233"
+    },
+    {
+      "rank": 2,
+      "title": "대학가 흔든 대법원장 탄핵… 연세·중앙·부산대 잇단 규탄 결의",
+      "summary": "23일 서울 신촌 총궐기 집회와 국회 행진 예고",
+      "article_count": 290,
+      "url": "https://newsboy.news/news/547234"
+    },
+    {
+      "rank": 3,
+      "title": "국회 '대법관 증인 신청'에 조희대 측 탄핵소추 '조기 각하' 맞불",
+      "summary": "재판관 기피 딜레마와 첫 변론준비기일을 둘러싼 법리 공방",
+      "article_count": 137,
+      "url": "https://newsboy.news/news/547235"
+    },
+    {
+      "rank": 4,
+      "title": "미 의회 대중 반도체 수출통제법 만장일치 통과, 글로벌 공급망 긴장",
+      "summary": "동맹국 장비 수출 규제 압박과 국내 반도체 업계 타격 우려",
+      "article_count": 130,
+      "url": "https://newsboy.news/news/547236"
+    },
+    {
+      "rank": 5,
+      "title": "정부, 내년 성장률 3.9% 전망 속 50조 원 민생 프로젝트 가동",
+      "summary": "양극화 완화와 미래 산업 육성을 위한 3대 핵심 경제 운용 방안",
+      "article_count": 101,
+      "url": "https://newsboy.news/news/547237"
+    },
+    {
+      "rank": 6,
+      "title": "KT·LG유플러스, AI 에이전트 스타트업 '피클'과 잇단 사업 협력",
+      "summary": "인프라 연계와 통화 발신 인증 체계 구축을 통한 신뢰성 확보",
+      "article_count": 86,
+      "url": "https://newsboy.news/news/547238"
+    },
+    {
+      "rank": 7,
+      "title": "내년 주거 안정에 35조원 투입… 중산층까지 공공임대 입주 확대",
+      "summary": "공실 임대주택 입주 요건 한시 해제 및 청년 대출 지원 기준 완화",
+      "article_count": 84,
+      "url": "https://newsboy.news/news/547239"
+    },
+    {
+      "rank": 8,
+      "title": "정부, 내년 서민금융 31조원 공급… 연 4.5% 10년 만기 100만원 대출 신설",
+      "summary": "소상공인 연체채무 5.4조 일괄 매입과 대통령의 추가 적극 대책 주문",
+      "article_count": 69,
+      "url": "https://newsboy.news/news/547240"
+    },
+    {
+      "rank": 9,
+      "title": "조희대 대법원장 탄핵 가결 후폭풍…법원·대학가 규탄과 공정성 논란",
+      "summary": "전국 법관들의 잇따른 결의문 채택과 헌재 탄핵심판 공정성 시비",
+      "article_count": 67,
+      "url": "https://newsboy.news/news/547241"
+    },
+    {
+      "rank": 10,
+      "title": "김정은 \"국가 핵태세 강화 추가 조치 단행\"…기존 국방·대외 노선 고수",
+      "summary": "신형 무기 부대 실전 배치와 군정 수뇌부 대대적 개편",
+      "article_count": 62,
+      "url": "https://newsboy.news/news/547242"
+    }
+  ]
+}
