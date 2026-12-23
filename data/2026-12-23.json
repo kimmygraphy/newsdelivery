@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-23T22:05:25+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "\"조희대 탄핵 규탄\" 서울대 등 잇단 결의안 통과… 신촌서 국회까지 행진",
+      "summary": "강원대·한림대 등 지역 대학가 총회 소집과 전국적 반발 확산",
+      "article_count": 293,
+      "url": "https://newsboy.news/news/548379"
+    },
+    {
+      "rank": 2,
+      "title": "한국은행 포함 공공기관 174곳 지방 이전 확정",
+      "summary": "2027년 하반기 이전 착수와 대규모 인구·세수 분산 효과",
+      "article_count": 270,
+      "url": "https://newsboy.news/news/548380"
+    },
+    {
+      "rank": 3,
+      "title": "조희대 대법원장 탄핵 규탄 대학생 5000명 신촌서 국회까지 총궐기 행진",
+      "summary": "사법부 압박 중단 촉구와 정치권의 엇갈린 반응",
+      "article_count": 214,
+      "url": "https://newsboy.news/news/548381"
+    },
+    {
+      "rank": 4,
+      "title": "정부의 한국은행 세종 이전 추진 발표…노조 “전면전” 맞서며 거센 반발",
+      "summary": "중앙은행 독립성 훼손 논란과 국회 한은법 개정 난항 전망",
+      "article_count": 163,
+      "url": "https://newsboy.news/news/548382"
+    },
+    {
+      "rank": 5,
+      "title": "'조희대 탄핵심판' 대법관 등 30여 명 증인 신청… 조 대법원장 측 \"재판 독립 침해\" 반발",
+      "summary": "일선 판사들의 유감 표명과 학계의 파면·비판 대립 속 29일 첫 변론준비기일 예고",
+      "article_count": 158,
+      "url": "https://newsboy.news/news/548383"
+    },
+    {
+      "rank": 6,
+      "title": "조희대 탄핵에 번지는 대학가 규탄과 민주당 내 '철회론' 분출",
+      "summary": "지도부의 단일대오 고수와 야당의 전면 필리버스터 대치",
+      "article_count": 122,
+      "url": "https://newsboy.news/news/548384"
+    },
+    {
+      "rank": 7,
+      "title": "한동훈 제명 가처분 첫 심문… 장동혁 직접 변론 속 긴급성·공정성 공방",
+      "summary": "댓글팀 의혹 규명과 하명 징계 논란 속 전당대회 출마 자격을 둘러싼 법정 다툼",
+      "article_count": 110,
+      "url": "https://newsboy.news/news/548385"
+    },
+    {
+      "rank": 8,
+      "title": "미 의회 '대중 반도체 통제법' 통과…서명 고심 속 전 세계 반발 확산",
+      "summary": "동맹국 동참 압박 논란과 10일간의 법안 처리 시한",
+      "article_count": 91,
+      "url": "https://newsboy.news/news/548386"
+    },
+    {
+      "rank": 9,
+      "title": "정부, 174개 기관 지방이전 계획 발표… 한은·금융 노조 총력 반발",
+      "summary": "비공공기관 강제 이전 논란과 총파업·소송 맞대응",
+      "article_count": 82,
+      "url": "https://newsboy.news/news/548387"
+    },
+    {
+      "rank": 10,
+      "title": "미국발 반도체 악재 뚫고 코스피 5200선 회복…기관·외인 순매수",
+      "summary": "규제 예외 조항 안도감 속 대형 반도체주 엇갈린 흐름",
+      "article_count": 57,
+      "url": "https://newsboy.news/news/548388"
+    }
+  ]
+}
