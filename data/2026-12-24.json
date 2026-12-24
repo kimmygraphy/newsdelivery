@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-24T22:05:44+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "\"사법부 지키러 국회로\"…조희대 탄핵 반대 대학생 8500명 총궐기",
+      "summary": "전국 20여 개 대학 규탄 결의 확산과 민주당 지도부의 당론 고수",
+      "article_count": 256,
+      "url": "https://newsboy.news/news/549325"
+    },
+    {
+      "rank": 2,
+      "title": "조희대 탄핵에 국회로 향한 대학생들…전국 대학가 규탄 결의 확산",
+      "summary": "국회 앞 도보 행진과 민주적 학내 숙의 속 연말 총회 정국 확산",
+      "article_count": 185,
+      "url": "https://newsboy.news/news/549326"
+    },
+    {
+      "rank": 3,
+      "title": "법원, 배현진 '당원권 정지' 징계 무효 판결…국민의힘 내홍 격화",
+      "summary": "친한계의 지도부 총사퇴 요구와 한동훈 제명 가처분 심리 속 당내 파장",
+      "article_count": 127,
+      "url": "https://newsboy.news/news/549327"
+    },
+    {
+      "rank": 4,
+      "title": "최태원·노소영 재산분할 9440억 원 대법원 확정…최 회장, 당일 전액 완납",
+      "summary": "SK㈜ 주식 분할 인정과 연 5% 지연이자 발생 전 신속한 채무 해소",
+      "article_count": 121,
+      "url": "https://newsboy.news/news/549328"
+    },
+    {
+      "rank": 5,
+      "title": "제6기 상급종합병원 47곳 지정… 강남세브란스·이대목동 탈락 속 5곳 신규 진입",
+      "summary": "14개 진료권역 세분화와 중증·응급의료 중심의 평가 기준 강화",
+      "article_count": 115,
+      "url": "https://newsboy.news/news/549329"
+    },
+    {
+      "rank": 6,
+      "title": "관세 폭탄 피한 미·중, 무역 휴전 6개월 연장 합의",
+      "summary": "반도체 수출 통제와 중국의 희토류 맞대응 변수",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/549330"
+    },
+    {
+      "rank": 7,
+      "title": "성탄절 오후부터 영하 16도 강력 한파…서해안·제주 최대 30cm 폭설",
+      "summary": "체감 영하 20도 돌풍과 도로 결빙 비상…일요일 전국 눈 확대",
+      "article_count": 96,
+      "url": "https://newsboy.news/news/549331"
+    },
+    {
+      "rank": 8,
+      "title": "미·중 무역 휴전 6개월 연장에 반도체주 반등… 코스피 상승 폭은 제한",
+      "summary": "트럼프 반도체 규제 거부권 시사와 미 물가 경계 속 외국인 순매도",
+      "article_count": 81,
+      "url": "https://newsboy.news/news/549332"
+    },
+    {
+      "rank": 9,
+      "title": "조희대 탄핵 정국에 여야 대치 격화… 일몰 민생법안 연내 처리 비상",
+      "summary": "8개 일몰법안 표류 위기와 필리버스터를 둘러싼 여야 책임 공방",
+      "article_count": 69,
+      "url": "https://newsboy.news/news/549333"
+    },
+    {
+      "rank": 10,
+      "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정…강태영 은행장은 연임",
+      "summary": "관치금융 논란 속 퇴직공직자 취업심사 과제와 6개 계열사 대표 교체 인사",
+      "article_count": 63,
+      "url": "https://newsboy.news/news/549334"
+    }
+  ]
+}
