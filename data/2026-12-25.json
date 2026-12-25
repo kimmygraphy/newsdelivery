@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-25",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-25T22:05:23+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵 규탄 나선 대학가…민주당, 대화 모색 속 '철회 딜레마'",
+      "summary": "여권 인사들의 대학생 비판 발언 논란과 정치권 훈계 공방",
+      "article_count": 114,
+      "url": "https://newsboy.news/news/549673"
+    },
+    {
+      "rank": 2,
+      "title": "성탄절 덮친 올겨울 최강 한파…내일 서울 영하 13도·서해안 최대 30cm 폭설",
+      "summary": "야간 집중 습설로 인한 시설물 붕괴 위험과 해안가 강풍·침수 대비",
+      "article_count": 111,
+      "url": "https://newsboy.news/news/549674"
+    },
+    {
+      "rank": 3,
+      "title": "진도 해상서 운반선 충돌로 벙커C유 유출…승선원 35명 전원 무사",
+      "summary": "강풍 속 긴급 차단선 구축과 인근 양식장 오염 피해 차단 총력",
+      "article_count": 109,
+      "url": "https://newsboy.news/news/549675"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 대법원장 탄핵 규탄 전국 대학가 학생총회 확산…중고생도 교복 행진 예고",
+      "summary": "전남대 압도적 가결을 기폭제로 한 지방 대학 연대와 정치권 직접 압박",
+      "article_count": 103,
+      "url": "https://newsboy.news/news/549676"
+    },
+    {
+      "rank": 5,
+      "title": "성탄절 선물 사러 부모 외출한 사이…전남 장흥 주택 화재로 3남매 숨져",
+      "summary": "노후 목조 주택의 급격한 연소와 화재 원인 규명 착수",
+      "article_count": 69,
+      "url": "https://newsboy.news/news/549677"
+    },
+    {
+      "rank": 6,
+      "title": "트럼프, 거부권 접고 대중 반도체 수출통제법 서명… 미·중 갈등 격화",
+      "summary": "초당적 의회 압박에 따른 입장 선회와 중국의 희토류 맞대응 경고",
+      "article_count": 68,
+      "url": "https://newsboy.news/news/549678"
+    },
+    {
+      "rank": 7,
+      "title": "이재명 대통령 내외, 성탄 미사·예배 참석…국민 평안과 화합 기원",
+      "summary": "2027 세계청년대회 정부 지원 약속과 소외된 이웃 포용 다짐",
+      "article_count": 58,
+      "url": "https://newsboy.news/news/549679"
+    },
+    {
+      "rank": 8,
+      "title": "국회 \"주 2~3회 집중심리\" vs 조희대 측 \"본안 전 각하\"…탄핵심판 정면충돌",
+      "summary": "'계엄 성명서' 진위 공방과 32명 증인 신청 둘러싼 절차 대립",
+      "article_count": 56,
+      "url": "https://newsboy.news/news/549680"
+    },
+    {
+      "rank": 9,
+      "title": "관세청 여행자 세관신고 웹 AI 해킹에 뚫려…86만 명 정보 유출 추정",
+      "summary": "긴급 접속 차단과 비상근무 돌입 및 국정원·KISA 합동 점검 추진",
+      "article_count": 43,
+      "url": "https://newsboy.news/news/549681"
+    },
+    {
+      "rank": 10,
+      "title": "트럼프 \"쿠바 군사행동 수주 내 결정\"… 카리브해 전운 고조",
+      "summary": "지도부 망명 압박과 쿠바의 전시 체제 맞불 속 의회 승인 논란",
+      "article_count": 33,
+      "url": "https://newsboy.news/news/549682"
+    }
+  ]
+}
