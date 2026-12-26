@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-26",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-26T22:05:24+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "서울 체감 영하 21도 올겨울 최강 한파…호남·제주 폭설 강타",
+      "summary": "전국 강풍·풍랑특보와 여객선·항공편 운항 차질 속출",
+      "article_count": 113,
+      "url": "https://newsboy.news/news/549926"
+    },
+    {
+      "rank": 2,
+      "title": "\"청년고용법 필리버스터 철회하라\" 李 대통령 요청에 여야 정면충돌",
+      "summary": "조희대 탄핵 공방 속 일몰 법안 시한 임박과 국회 파행",
+      "article_count": 79,
+      "url": "https://newsboy.news/news/549927"
+    },
+    {
+      "rank": 3,
+      "title": "대법원장 탄핵 반대 번지는 대학가… 잇단 폄훼 설화에 청년 여론 악화",
+      "summary": "야권의 탄핵 철회 압박과 여당 내부 자성론 분출",
+      "article_count": 73,
+      "url": "https://newsboy.news/news/549928"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 탄핵심판 첫 기일 앞두고 '법관 26명 증인 신청' 격돌",
+      "summary": "격려금·업무추진비 입증 공세와 사법권 침해 맞불",
+      "article_count": 48,
+      "url": "https://newsboy.news/news/549929"
+    },
+    {
+      "rank": 5,
+      "title": "폭설·강풍 덮친 제주…한라산 전면 통제되고 하늘길·산간도로 마비",
+      "summary": "항공기 무더기 결항 사태와 전신주 전도 등 안전사고 속출",
+      "article_count": 43,
+      "url": "https://newsboy.news/news/549930"
+    },
+    {
+      "rank": 6,
+      "title": "대학가 '조희대 탄핵 규탄' 총회 릴레이…청소년 교복 집회도 확산",
+      "summary": "전국 20여 개 대학 결의안 공식 채택과 청소년층의 국회·당사 행진 예고",
+      "article_count": 32,
+      "url": "https://newsboy.news/news/549931"
+    },
+    {
+      "rank": 7,
+      "title": "한반도 서해 상공서 '육각별' 이상현상 포착…美 국방부 기밀 영상 공개",
+      "summary": "트럼프 지시로 풀린 군 관측 기록과 미 당국의 섣부른 확대 해석 경계",
+      "article_count": 32,
+      "url": "https://newsboy.news/news/549932"
+    },
+    {
+      "rank": 8,
+      "title": "어린 두 자녀 태운 채 만취 질주…대전서 택시 들이받고 전복",
+      "summary": "면허 취소 수치 운전자 입건과 6명 부상 피해",
+      "article_count": 29,
+      "url": "https://newsboy.news/news/549933"
+    },
+    {
+      "rank": 9,
+      "title": "북한 해커들 생성형 AI로 '얼굴' 도용…가짜 화상통화로 4억 달러 탈취",
+      "summary": "전 세계 1,400여 명 정보 유출과 글로벌 거래소 보안 키 노출 피해",
+      "article_count": 28,
+      "url": "https://newsboy.news/news/549934"
+    },
+    {
+      "rank": 10,
+      "title": "전국 주유소 휘발유 가격 32주 연속 하락…평균 1810원대 기록",
+      "summary": "국제유가 소폭 반등 속 정부의 석유 최고가격 동결 유지",
+      "article_count": 21,
+      "url": "https://newsboy.news/news/549935"
+    }
+  ]
+}
