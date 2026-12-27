@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-27T22:05:46+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 대법원장 탄핵 규탄…교복 입은 중·고등학생 2천여 명 여의도 행진",
+      "summary": "사법부 독립 수호 요구와 집회 참여 학생 보호 촉구",
+      "article_count": 180,
+      "url": "https://newsboy.news/news/550325"
+    },
+    {
+      "rank": 2,
+      "title": "서울 전역 대설주의보 속 최대 7cm 눈…월요일 출근길 빙판길 비상",
+      "summary": "영하권 도로 결빙 위험과 서울시 제설 비상근무 돌입",
+      "article_count": 137,
+      "url": "https://newsboy.news/news/550326"
+    },
+    {
+      "rank": 3,
+      "title": "네이버클라우드 공공 서비스 해킹…고객사 200여 곳 인증정보 유출",
+      "summary": "임시 인증키 전면 무효화와 관계기관 합동 세부 조사 착수",
+      "article_count": 122,
+      "url": "https://newsboy.news/news/550327"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 탄핵 놓고 커지는 안팎 반발에 與 지도부 속도전",
+      "summary": "당내 철회 요구와 野 자유투표 압박 속 헌재 집중심리 추진",
+      "article_count": 114,
+      "url": "https://newsboy.news/news/550328"
+    },
+    {
+      "rank": 5,
+      "title": "이 대통령 \"권한은 강제할 수 있는 힘, 반발해도 할 일 해내야\"",
+      "summary": "공공기관 지방 이전을 둘러싼 대통령의 정책 강행 의지와 야권의 독재 선언 반발 공방",
+      "article_count": 110,
+      "url": "https://newsboy.news/news/550329"
+    },
+    {
+      "rank": 6,
+      "title": "조희대 대법원장 탄핵심판 29일 첫 준비기일…심판정 첫 공방",
+      "summary": "대규모 법관 증인 신청과 조기 각하 요구를 둘러싼 핵심 법리 공방",
+      "article_count": 85,
+      "url": "https://newsboy.news/news/550330"
+    },
+    {
+      "rank": 7,
+      "title": "호남·제주에 최대 40㎝ 폭설 강풍…사고와 고립 잇따라",
+      "summary": "하늘길·바닷길 마비와 산간 도로 전면 통제",
+      "article_count": 80,
+      "url": "https://newsboy.news/news/550331"
+    },
+    {
+      "rank": 8,
+      "title": "SK하이닉스, 7세대 'HBM4E 8단' 세계 최초 조기 양산 돌입",
+      "summary": "빅테크 맞춤형 공급량 50% 확대 전략과 차세대 메모리 주도권 경쟁",
+      "article_count": 75,
+      "url": "https://newsboy.news/news/550332"
+    },
+    {
+      "rank": 9,
+      "title": "정부의 한국은행 세종 이전 추진에 한은 TF 맞대응",
+      "summary": "중앙은행 독립성 우려와 여야 입법 대치",
+      "article_count": 68,
+      "url": "https://newsboy.news/news/550333"
+    },
+    {
+      "rank": 10,
+      "title": "대법원장 탄핵 반대 도보투쟁 속… 장동혁 지도부 흔드는 조기 전대론",
+      "summary": "배현진 징계 무효 판결에 따른 사퇴 압박과 보수 진영의 각개전투",
+      "article_count": 66,
+      "url": "https://newsboy.news/news/550334"
+    }
+  ]
+}
