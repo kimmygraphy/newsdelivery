@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-28",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-28T22:05:28+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "조희대 탄핵 철회 요구에 징계 경고한 김민석… 당내 반발 속 강행 방침",
+      "summary": "탄핵심판 결과와 당대표 거취 연계 차단 속 당내 반발 확산",
+      "article_count": 227,
+      "url": "https://newsboy.news/news/551331"
+    },
+    {
+      "rank": 2,
+      "title": "전국 대학가 덮친 ‘조희대 탄핵’ 규탄…중·고생 거리 행진까지 확산",
+      "summary": "압도적 결의안 가결 속 개회 정족수 미달 무산과 학내 찬반 격론 공존",
+      "article_count": 224,
+      "url": "https://newsboy.news/news/551332"
+    },
+    {
+      "rank": 3,
+      "title": "미국, 쿠바 아바나 군사시설 전격 공습…1961년 이후 첫 직접 충돌",
+      "summary": "지상전 확대 자제 선언과 쿠바의 결사항전 속 미 의회의 거센 반발",
+      "article_count": 185,
+      "url": "https://newsboy.news/news/551333"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 대법원장 탄핵심판 첫 준비기일, '집중심리' 대 '즉각 각하' 정면충돌",
+      "summary": "전·현직 대법관 대규모 증인 신청과 헌재의 9인 재판부 유지 결정",
+      "article_count": 183,
+      "url": "https://newsboy.news/news/551334"
+    },
+    {
+      "rank": 5,
+      "title": "李대통령 '공직자 권한' 발언에 野 \"독재 선언\" 규탄하며 정면충돌",
+      "summary": "권한 행사 개념과 대법원장 탄핵 현안을 둘러싼 여야 대치",
+      "article_count": 131,
+      "url": "https://newsboy.news/news/551335"
+    },
+    {
+      "rank": 6,
+      "title": "유통·금융 거쳐 클라우드까지 뚫렸다… 산업계 파고든 연쇄 해킹에 개인정보 유출 확산",
+      "summary": "외주망과 관리자 계정 노린 전방위 침투와 긴급 차단 조치",
+      "article_count": 113,
+      "url": "https://newsboy.news/news/551336"
+    },
+    {
+      "rank": 7,
+      "title": "강원 최대 53㎝ 폭설에 출근길 도로 살얼음…전국 빙판길 비상",
+      "summary": "지자체 제설 비상근무와 전철 증편 대응 속 영하 12도 한파 예보",
+      "article_count": 111,
+      "url": "https://newsboy.news/news/551337"
+    },
+    {
+      "rank": 8,
+      "title": "트럼프, 대중 반도체 통제법 서명 거부…거부권 안 써 자동 발효 수순",
+      "summary": "미·중 관계 악화 우려와 대만 침공 경고 논란 속 법안 발효",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/551338"
+    },
+    {
+      "rank": 9,
+      "title": "美 반도체 규제와 연말 양도세 회피 매물에 코스피 2%대 급락",
+      "summary": "개인 2조 원대 순매도 폭탄과 배당락 직후 변동성 확대 우려",
+      "article_count": 82,
+      "url": "https://newsboy.news/news/551339"
+    },
+    {
+      "rank": 10,
+      "title": "정용진 신세계 회장 “주주 친화 기업 도약”… AI 중심 사업 재설계 선언",
+      "summary": "창업자 정신과 총수 책임 경영 앞세운 비즈니스 전면 대전환",
+      "article_count": 71,
+      "url": "https://newsboy.news/news/551340"
+    }
+  ]
+}
