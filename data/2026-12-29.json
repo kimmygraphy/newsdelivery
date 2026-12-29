@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-29",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-29T22:05:38+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "김민석, 대법원장 탄핵에 ‘공천 가점’ 시사… 당내 책임론 속 내홍 확산",
+      "summary": "헌재 기각 시 거취 연계 일축과 윤리심판원 기각 후 계파 갈등 심화",
+      "article_count": 271,
+      "url": "https://newsboy.news/news/552380"
+    },
+    {
+      "rank": 2,
+      "title": "헌정사 첫 조희대 대법원장 탄핵심판 개시… 첫 공방부터 '사전 각하' 충돌",
+      "summary": "소추권 남용 공방 속 6대 사유 보완 지시와 대법관 증인 채택 쟁점",
+      "article_count": 167,
+      "url": "https://newsboy.news/news/552381"
+    },
+    {
+      "rank": 3,
+      "title": "트럼프, \"본토 위협 제거\" 쿠바 전격 공습…쿠바는 단교 선언",
+      "summary": "의회 사전 승인 없는 군사행동 논란과 추가 타격 경고",
+      "article_count": 143,
+      "url": "https://newsboy.news/news/552382"
+    },
+    {
+      "rank": 4,
+      "title": "조희대 대법원장 탄핵 반발…전국 대학가 잇단 학생총회로 규탄 결의",
+      "summary": "경북대 압도적 가결과 거수투표 전환 속 정족수 미달 무산 명암",
+      "article_count": 136,
+      "url": "https://newsboy.news/news/552383"
+    },
+    {
+      "rank": 5,
+      "title": "국민의힘 필리버스터에 범여권 이탈까지…일몰법 5건 연내 처리 불투명",
+      "summary": "민주당 로텐더홀 농성과 입법 공백 우려 속 정국 대치 심화",
+      "article_count": 112,
+      "url": "https://newsboy.news/news/552384"
+    },
+    {
+      "rank": 6,
+      "title": "이재명 대통령, 공공기관 지방 이전 정면돌파 선언… \"국민 주신 힘으로 실행\"",
+      "summary": "노조 반발 집회 예고와 야당 비판 속 정주 여건 신속 개선 주문",
+      "article_count": 106,
+      "url": "https://newsboy.news/news/552385"
+    },
+    {
+      "rank": 7,
+      "title": "콜센터 솔루션 해킹에 동원·오뚜기 등 고객 개인정보 2만4천여 건 유출",
+      "summary": "침입 경로 차단 및 KISA 신고와 스미싱 2차 피해 주의 당부",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/552386"
+    },
+    {
+      "rank": 8,
+      "title": "무안공항 여객기 참사 2주기…유가족 \"책임자 처벌·진상규명\" 촉구",
+      "summary": "정부 공식 추모식 무산과 유해 부실 수습에 대한 공식 사죄",
+      "article_count": 93,
+      "url": "https://newsboy.news/news/552387"
+    },
+    {
+      "rank": 9,
+      "title": "경제단체장들 “수출 1조달러 안주 안 돼…AI 전환과 규제 개혁 시급”",
+      "summary": "성장역진형 규제 개선과 노동시장 유연화 촉구",
+      "article_count": 87,
+      "url": "https://newsboy.news/news/552388"
+    },
+    {
+      "rank": 10,
+      "title": "세밑 전국 눈·비 뒤 새해 첫날 체감 영하 19도 강력 한파",
+      "summary": "빙판길 위험과 동해안 건조특보 속 세밑 눈·비 예보",
+      "article_count": 76,
+      "url": "https://newsboy.news/news/552389"
+    }
+  ]
+}
