@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2026-12-30T22:05:26+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "\"탄핵 자신 없다\" 김의겸 사임·김민석 '기강잡기'…민주당 내홍 격화",
+      "summary": "최민희 중징계 가처분 신청과 윤리심판원 결정 불복에 번진 계파 분열",
+      "article_count": 205,
+      "url": "https://newsboy.news/news/553442"
+    },
+    {
+      "rank": 2,
+      "title": "‘조건부 승인’ 뒤집은 공정위, 네이버파이낸셜·두나무 결합 전면 불허",
+      "summary": "플랫폼 독점 우려에 막힌 10조 원 투자와 글로벌 진출 구상",
+      "article_count": 192,
+      "url": "https://newsboy.news/news/553443"
+    },
+    {
+      "rank": 3,
+      "title": "국회, 조희대 탄핵심판에 ‘법관 26명’ 증인 신청… 대법원장 측 “소추권 남용” 맞불",
+      "summary": "재판 절차 석명 요구와 소추단 내 파장 속 1월 12일 2차 기일 예정",
+      "article_count": 165,
+      "url": "https://newsboy.news/news/553444"
+    },
+    {
+      "rank": 4,
+      "title": "태릉CC 유산영향평가 통과…내년 2월 조기 지구지정 추진",
+      "summary": "저밀도 조건 속 6800가구 공급과 교통망 확충 과제",
+      "article_count": 152,
+      "url": "https://newsboy.news/news/553445"
+    },
+    {
+      "rank": 5,
+      "title": "전국 대학가 학생총회서 '조희대 탄핵 규탄' 압도적 가결 확산",
+      "summary": "후속 대응 권한 위임 안건 표결과 대학별 정족수 충족 진통",
+      "article_count": 140,
+      "url": "https://newsboy.news/news/553446"
+    },
+    {
+      "rank": 6,
+      "title": "9000선 뚫고 요동친 코스피, 연간 22.9% 오른 5177.80으로 폐장",
+      "summary": "반도체 대형주 급락과 외국인의 232조 원 역대 최대 순매도",
+      "article_count": 131,
+      "url": "https://newsboy.news/news/553447"
+    },
+    {
+      "rank": 7,
+      "title": "\"美와 못 지낼 이유 없어, 韓은 배척\"…김정은, '통미봉남' 공식화",
+      "summary": "핵보유국 인정 요구와 신설 전략미사일 부대 실전 배치 태세",
+      "article_count": 119,
+      "url": "https://newsboy.news/news/553448"
+    },
+    {
+      "rank": 8,
+      "title": "새해 첫날 체감온도 영하 20도 안팎 급락…전국 눈·비 뒤 강력 한파",
+      "summary": "서쪽 지역 대설특보 가능성과 결빙·동파 주의 당부",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/553449"
+    },
+    {
+      "rank": 9,
+      "title": "쿠바 공습에 규탄장 된 유엔 안보리…동맹국마저 등돌린 미국",
+      "summary": "국제법 위반 논란과 미 의회의 전쟁 권한 제한 추진",
+      "article_count": 64,
+      "url": "https://newsboy.news/news/553450"
+    },
+    {
+      "rank": 10,
+      "title": "정부, 세계 최고 수준 '프론티어 AI' 개발 착수…4.6조 투입",
+      "summary": "민간 주도 합작기업 출범과 차세대 GPU 인프라 집중 지원",
+      "article_count": 61,
+      "url": "https://newsboy.news/news/553451"
+    }
+  ]
+}
