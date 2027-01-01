@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-01",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2027-01-01T22:05:25+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "김민석 예방받은 문재인 전 대통령, “대학생 선동 규정 말고 당내 화합 우선해야”",
+      "summary": "새해 첫날 지도부의 평산마을 예방과 총선 승리를 위한 단결 및 청년 소통 주문",
+      "article_count": 132,
+      "url": "https://newsboy.news/news/554618"
+    },
+    {
+      "rank": 2,
+      "title": "새해 첫날 영하 24도 안팎 강력 한파…서해안·제주엔 최대 30㎝ 폭설",
+      "summary": "연휴 내내 이어지는 혹한과 빙판길 위험",
+      "article_count": 103,
+      "url": "https://newsboy.news/news/554619"
+    },
+    {
+      "rank": 3,
+      "title": "\"도입 넘어 실질 사업화로\"…주요 대기업 총수 신년사 일제히 'AI 성과' 정조준",
+      "summary": "기업 작동 원리 근본 재설계와 과감한 속도전 주문",
+      "article_count": 94,
+      "url": "https://newsboy.news/news/554620"
+    },
+    {
+      "rank": 4,
+      "title": "韓 연간 수출 사상 첫 1조 달러 돌파…세계 4위 진입 전망",
+      "summary": "반도체 주도 4048억 달러 무역흑자 신기록",
+      "article_count": 74,
+      "url": "https://newsboy.news/news/554621"
+    },
+    {
+      "rank": 5,
+      "title": "트럼프, 캐나다산 車·부품 관세 35%로 전격 인상…한국 등 흑자국 압박",
+      "summary": "USMCA 면제 부품까지 35% 신규 과세와 캐나다의 즉각 보복 경고",
+      "article_count": 50,
+      "url": "https://newsboy.news/news/554622"
+    },
+    {
+      "rank": 6,
+      "title": "김어준, 대법원장 탄핵 철회 요구 대학생에 “앞뒤 안 맞아” 직격",
+      "summary": "2차 총궐기 예고와 탄핵소추 철회 절차의 법적 가능성 논란",
+      "article_count": 42,
+      "url": "https://newsboy.news/news/554623"
+    },
+    {
+      "rank": 7,
+      "title": "서울대 구글 메일 업체 해킹…학내 구성원 개인정보 유출",
+      "summary": "경로 차단·관계기관 신고 조치와 사칭 메일 주의 당부",
+      "article_count": 41,
+      "url": "https://newsboy.news/news/554624"
+    },
+    {
+      "rank": 8,
+      "title": "\"2027년은 민생 역전의 시간\"…이재명 대통령, 신년사서 양극화 극복 제시",
+      "summary": "주거·일자리·서민금융 3대 민생 프로젝트와 비정상의 정상화 강력 추진",
+      "article_count": 40,
+      "url": "https://newsboy.news/news/554625"
+    },
+    {
+      "rank": 9,
+      "title": "트럼프 '이란 재공습' 검토…이란 \"무제한 보복\" 맞서며 전운 고조",
+      "summary": "이스라엘의 군사 공조와 국제 유가 급등 속 긴장 완화 중재 시도",
+      "article_count": 39,
+      "url": "https://newsboy.news/news/554626"
+    },
+    {
+      "rank": 10,
+      "title": "'AI 부정행위' 세무사 수석 합격자, 여친·가족 계정 20여 개 동원",
+      "summary": "여자친구 주거지 압수수색과 국가시험 전반 공모 의혹 수사 확대",
+      "article_count": 38,
+      "url": "https://newsboy.news/news/554627"
+    }
+  ]
+}
