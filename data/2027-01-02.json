@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "period": "오늘 06시~12시까지 모은 주요 뉴스",
+  "crawled_at": "2027-01-02T22:05:22+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "美·이스라엘 이란 전역 대공습 재개…이란도 미군 기지 겨냥해 전면 보복",
+      "summary": "포르도 핵시설 피격과 주변국 방공망 가동 속 전면전 확전 위기",
+      "article_count": 216,
+      "url": "https://newsboy.news/news/554915"
+    },
+    {
+      "rank": 2,
+      "title": "미 이란 공습에 국제유가 요동…정부, 휘발유 최고가격제 재도입 검토",
+      "summary": "자원 수급 긴급 점검과 주유소 합동단속 착수",
+      "article_count": 124,
+      "url": "https://newsboy.news/news/554916"
+    },
+    {
+      "rank": 3,
+      "title": "새해 첫 주말 영하 15도 한파 지속…서해안 폭설 이어 수도권 대설 예보",
+      "summary": "서해안 일대 도로 통제·사고 발생과 수도권 도로 살얼음 안전 주의 당부",
+      "article_count": 104,
+      "url": "https://newsboy.news/news/554917"
+    },
+    {
+      "rank": 4,
+      "title": "美·이스라엘 이란 재공습에 정부 긴급 소집…국민·선박 안전 총력 점검",
+      "summary": "중동 체류 국민 피해 점검과 유가 급등 대비 자원 수급 대응책 마련",
+      "article_count": 83,
+      "url": "https://newsboy.news/news/554918"
+    },
+    {
+      "rank": 5,
+      "title": "미국·이스라엘 대이란 공습 재개…미군, 9.8톤 초대형 폭탄 'MOAB' 투하",
+      "summary": "작전 장기화 천명과 지하 핵시설 추가 타격 예고 속 이란의 미사일 반격",
+      "article_count": 77,
+      "url": "https://newsboy.news/news/554919"
+    },
+    {
+      "rank": 6,
+      "title": "미·이스라엘, 이란 공격 재개… 최고지도자 하메네이 표적 공습",
+      "summary": "이란 수뇌부 동시 타격과 엇갈린 생사 주장",
+      "article_count": 62,
+      "url": "https://newsboy.news/news/554920"
+    },
+    {
+      "rank": 7,
+      "title": "조희대 측 '직무정지 가처분' 검토에 탄핵소추단 반발…\"파면 앞당길 것\"",
+      "summary": "헌법상 방어권 논란과 1월 12일 2차 기일 전 신청 여부",
+      "article_count": 61,
+      "url": "https://newsboy.news/news/554921"
+    },
+    {
+      "rank": 8,
+      "title": "제주 해안 덮친 기름 유출 피해…제주도, 특별재난지역 선포 건의",
+      "summary": "정부의 긴급 재정·현장 지원 검토와 민관 방제 총력전",
+      "article_count": 48,
+      "url": "https://newsboy.news/news/554922"
+    },
+    {
+      "rank": 9,
+      "title": "美 이란 공습 재개에 불붙은 청해부대 '우회 파병' 논란",
+      "summary": "작전구역 확대 의결과 전력 증원을 둘러싼 정치권 공방",
+      "article_count": 41,
+      "url": "https://newsboy.news/news/554923"
+    },
+    {
+      "rank": 10,
+      "title": "새해 첫날 친구들과 천마산 해맞이 나선 고교생, 하산 중 50m 추락사",
+      "summary": "발을 헛디딘 뒤 굴러떨어진 사고 정황과 경찰의 세부 경위 조사",
+      "article_count": 28,
+      "url": "https://newsboy.news/news/554924"
+    }
+  ]
+}
